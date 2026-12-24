@@ -1,0 +1,3897 @@
+{
+ "cold.1": {
+  "hash": "2468fba51332",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.56,
+  "text": "Sixty-one years you have slept."
+ },
+ "cold.2": {
+  "hash": "259e2e993f41",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.33,
+  "text": "The seal you made of your own mind is cracking."
+ },
+ "cold.3": {
+  "hash": "b39160dfb9ec",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.35,
+  "text": "Something is growing through it."
+ },
+ "cold.4": {
+  "hash": "a284a2af7172",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.43,
+  "text": "Wake up. Wake up. It's in the harbour ward.",
+  "speaker": "Odile Varga"
+ },
+ "cold.5": {
+  "hash": "d19210244f0c",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 0.94,
+  "text": "Make it answer.",
+  "speaker": "Odile Varga"
+ },
+ "story.1": {
+  "hash": "916bce127e7c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+af_bella:0.6,af_heart:0.4",
+  "seconds": 5.07,
+  "text": "There is a cracked ward-stone in your hand. Coral is growing through it. Make it answer."
+ },
+ "story.2": {
+  "hash": "15188864b442",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.17,
+  "text": "Three barges grounded last night. The gauge takes two readings, and the dial must show their total."
+ },
+ "story.3": {
+  "hash": "bb4770026380",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.55,
+  "text": "The low bridge rises with the titan's breath. The barge must dump ballast to pass under it."
+ },
+ "story.4": {
+  "hash": "d198cd76c6d1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.87,
+  "text": "Every crate is blessed to the same weight. The loader must know what the deck is carrying."
+ },
+ "story.5": {
+  "hash": "9465aa97dbe8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.21,
+  "text": "The trimaran is built from a lesser titan's ribs. Three sensors, one reading."
+ },
+ "story.6": {
+  "hash": "8e08772dcd68",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.33,
+  "text": "You wrote this ward once. It keeps the ferries above the upward tide.",
+  "speaker": "Odile Varga"
+ },
+ "story.7": {
+  "hash": "be1ece6ff37b",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 5.59,
+  "text": "The Bloom got into the fare-box. It's charging refugees everything they own. Fix the price before there's a riot.",
+  "speaker": "Tamsin Quell"
+ },
+ "story.8": {
+  "hash": "b6375fa3a36d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.85,
+  "text": "The sounder reports depth as a positive number. The sky-pilots' charts mark it as negative."
+ },
+ "story.9": {
+  "hash": "cabcf4017f89",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.81,
+  "text": "Divers split their coral-free finds evenly. The remainder goes to the Guild, as is traditional and resented."
+ },
+ "story.10": {
+  "hash": "72de110a4acd",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.46,
+  "text": "The barrier runs on a curve in your own handwriting, and the Bloom has been rewriting it a digit at a time."
+ },
+ "story.11": {
+  "hash": "c0cc9a2e90fb",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 5.01,
+  "text": "Nobody remembers why it was built as a cube. It just has to know how much it holds.",
+  "speaker": "Tamsin Quell"
+ },
+ "story.12": {
+  "hash": "0ebae3f491cc",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.17,
+  "text": "The governor's glass is cracked, so it reads the flow three too low. Find the true flow once, and keep it by you."
+ },
+ "story.13": {
+  "hash": "54ab98b37a78",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.21,
+  "text": "Lock 4 opens only when its chamber is empty. Right now the Bloom opens it whenever it likes."
+ },
+ "story.14": {
+  "hash": "0c485039d554",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.61,
+  "text": "Two boats reach the narrow lock at once. The heavier goes first, by the old law and by mass."
+ },
+ "story.15": {
+  "hash": "5b4782b21cdc",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.31,
+  "text": "When the titan breathes, the sea rises upward through the canals. The gate must match whichever side is higher."
+ },
+ "story.16": {
+  "hash": "2e4006c69ed3",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 8.62,
+  "text": "The meter counts up and down from an old chalk line on the wall. The lockkeeper only cares how far from the line the water is."
+ },
+ "story.17": {
+  "hash": "959cc55d2944",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.3,
+  "text": "A drunk lockkeeper once opened it 400 turns and the low ward fell into the sky for an afternoon. There is a plaque."
+ },
+ "story.18": {
+  "hash": "11d59e3d8149",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.65,
+  "text": "The vane only needs a direction: ebb, slack, or flood."
+ },
+ "story.19": {
+  "hash": "d1524806b7f0",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.17,
+  "text": "The titan takes a long breath in leap years, by the old Empire calendar. Get it wrong and the locks open early."
+ },
+ "story.20": {
+  "hash": "00d107f9f86e",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 8.0,
+  "text": "The Bloom holds the east canal through this gate. Refugee barges can't pay what it charges. Seal the real schedule and the canal is ours.",
+  "speaker": "Tamsin Quell"
+ },
+ "story.21": {
+  "hash": "ae06e218bfa3",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.42,
+  "text": "Every bell in Ostmere is ringing and won't stop. Start with the tower bell: one ring at one o'clock, two at two."
+ },
+ "story.22": {
+  "hash": "c9cd42ba2a52",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.53,
+  "text": "The harbour oracle asks every year how many ways the ferries can queue. This year the answer decides who evacuates first."
+ },
+ "story.23": {
+  "hash": "6044d2c827dd",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.1,
+  "text": "Each peal multiplies the resonance in the Narrows. The flood-warden needs to know how bad it gets."
+ },
+ "story.24": {
+  "hash": "ef8e1a46abcf",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.83,
+  "text": "Two gears in the tower clock have lost the little one that ran between them. Its teeth must go evenly into both."
+ },
+ "story.25": {
+  "hash": "2689f30c6dec",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.03,
+  "text": "The tower's brass display has only so many wheels. How many does this count need?"
+ },
+ "story.26": {
+  "hash": "075d49bb9fa5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.61,
+  "text": "Ferry tokens are warded: only their digit sum proves them real. Bloom forgeries always get it wrong."
+ },
+ "story.27": {
+  "hash": "6031f57e79a9",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.21,
+  "text": "The sandbars off Shoalmouth grow in a famous pattern. The pilots need this year's count."
+ },
+ "story.28": {
+  "hash": "cf2d5a29d5c1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.04,
+  "text": "A bottle sealed by the Bloom drifts from buoy to buoy by a rule of its own. Pell bets you can't predict it."
+ },
+ "story.29": {
+  "hash": "f0904e4afe05",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.0,
+  "text": "Coral never grows on prime-numbered buoys. Nobody knows why. The painters want to know which ones are safe."
+ },
+ "story.30": {
+  "hash": "6f0e88db8923",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.42,
+  "text": "A Bloom-touched clerk wrote every number backwards for a year before anyone noticed the coral behind his eyes."
+ },
+ "story.31": {
+  "hash": "eb8b5b88d6ac",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.27,
+  "text": "Thirty-two lamps, one word. Only the bottom four face the harbour mouth, where the titan's eye lies under the water."
+ },
+ "story.32": {
+  "hash": "1b5221429f2e",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 3.14,
+  "text": "One lamp at a time. The moon hates being shouted at.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "story.33": {
+  "hash": "bb49ad933c1a",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 4.5,
+  "text": "I hang my lamps in pairs. When a pair disagrees, somebody has touched one.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "story.34": {
+  "hash": "f1c5e302ac84",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.88,
+  "text": "How many are burning? Before you start counting, Odile coughs meaningfully."
+ },
+ "story.35": {
+  "hash": "a4de5704d41a",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.14,
+  "text": "The moon only listens to the highest lit lamp."
+ },
+ "story.36": {
+  "hash": "ce236e0cda2d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.35,
+  "text": "Patterns that are powers of two are the moon's own words. They mean danger."
+ },
+ "story.37": {
+  "hash": "060315d64502",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.98,
+  "text": "The spire's tide-counters never go negative. Their numbers run to four billion, and a signed divide ruins them."
+ },
+ "story.38": {
+  "hash": "6da5b8749c6b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.54,
+  "text": "The holdouts hide their night signals from the drowned spires across the water."
+ },
+ "story.39": {
+  "hash": "32c7326523b2",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.35,
+  "text": "The new lamps take one word each: red, green, blue, eight bits apiece."
+ },
+ "story.40": {
+  "hash": "baa4435c9fe3",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 8.84,
+  "text": "The harbour-side spire mirrors the sea-side one. Bit 0 becomes bit 7. Every night. Across the water, a drowned spire goes dark."
+ },
+ "story.41": {
+  "hash": "862f8fd722f6",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.02,
+  "text": "The Wire's singing, but nobody's singing into it! First, make the relay pass the song through."
+ },
+ "story.42": {
+  "hash": "a47252409817",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.52,
+  "text": "The Wire loses half its voice crossing the coral marsh."
+ },
+ "story.43": {
+  "hash": "3db861ecaf73",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.61,
+  "text": "Coral on the Wire sings negative ghost-numbers."
+ },
+ "story.44": {
+  "hash": "ec023fd5b262",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.01,
+  "text": "Refugee boats keep arriving. The harbour-reeve needs the total after each one."
+ },
+ "story.45": {
+  "hash": "6cc318390bd8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.99,
+  "text": "Gulls sit on the Wire and make it stutter the same number again and again."
+ },
+ "story.46": {
+  "hash": "53ce52b636a8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.67,
+  "text": "Ships report in pairs: cargo in, cargo out. The first value says how many pairs follow."
+ },
+ "story.47": {
+  "hash": "497a2338558b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.16,
+  "text": "The market wants one number from the whole morning's catch."
+ },
+ "story.48": {
+  "hash": "c6c59256f014",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.89,
+  "text": "The ringers count down to every toll. Send them a number; they want the whole countdown."
+ },
+ "story.49": {
+  "hash": "e55d7da12183",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.61,
+  "text": "The Shoalmouth relay-bell has its threads crossed. Not all of them, which is worse."
+ },
+ "story.50": {
+  "hash": "f31e4f1a6c05",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.87,
+  "text": "The tide-readers want the changes, not the readings. Then the Wire sings your name."
+ },
+ "story.51": {
+  "hash": "ee6281740ad9",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.12,
+  "text": "Your mind is on these shelves. You put it here. The first shelf is a row of 32-bit tallies."
+ },
+ "story.52": {
+  "hash": "d6d0b4d3e80c",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 2.39,
+  "text": "You read, and I will catalogue.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "story.53": {
+  "hash": "30e76a3474fa",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.37,
+  "text": "How many years does this shelf remember?"
+ },
+ "story.54": {
+  "hash": "b592af6dbfc0",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.03,
+  "text": "The largest Page is the one the Bloom wants most. Find it first."
+ },
+ "story.55": {
+  "hash": "7a2d505c8834",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.34,
+  "text": "An old ward needs a table carved into its Page. You remember carving it the first time. Just about."
+ },
+ "story.56": {
+  "hash": "c0cade8e5b26",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.69,
+  "text": "The Bloom wrote this shelf backwards. Turn it round, in place."
+ },
+ "story.57": {
+  "hash": "dff4c009a5c8",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 5.14,
+  "text": "Words, at last: one byte per letter. I want to know how many of the letters are vowels.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "story.58": {
+  "hash": "3909d882a26a",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.61,
+  "text": "Some Pages don't say how long their words are. They just stop with a zero."
+ },
+ "story.59": {
+  "hash": "cf17336d06c4",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.35,
+  "text": "My moon-glass lantern can only read capitals.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "story.60": {
+  "hash": "f5155db4bc07",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 10.86,
+  "text": "On the lowest shelf: a Page in your own hand, half grown over. Copy it before the coral takes the rest. As the bytes move, you begin to know the words."
+ },
+ "story.61": {
+  "hash": "49b79d2b5fd8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 8.28,
+  "text": "The titan's heartbeat ledger has a number for every century. Added up in thirty-two bits, it overflowed by the second century."
+ },
+ "story.62": {
+  "hash": "072a42a9b772",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.74,
+  "text": "An Empire astronomer asked how many ways the titan's scales could be ordered. The answer needed 64 bits."
+ },
+ "story.63": {
+  "hash": "326b64dde6d4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.14,
+  "text": "Two tide counters multiply into a number neither can hold. The gates have to share it out all the same."
+ },
+ "story.64": {
+  "hash": "7e1dad32970d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.03,
+  "text": "The binder sewed this ledger with its two halves the wrong way round."
+ },
+ "story.65": {
+  "hash": "b12f66113899",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.19,
+  "text": "One star, sighted all night by every telescope on the spire, and no two agree. The star-chart will take the average."
+ },
+ "story.66": {
+  "hash": "e0c8d21c5994",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.65,
+  "text": "The titan's left eye and the lighthouse: how far apart?"
+ },
+ "story.67": {
+  "hash": "2cbe1bf006c5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.63,
+  "text": "Moon-glass lanterns are rated in the Empire's degrees. The holdouts' thermometers aren't."
+ },
+ "story.68": {
+  "hash": "eb0d050dda0f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.31,
+  "text": "The engravers need whole numbers. Ties go to the even neighbour, as the Empire did it."
+ },
+ "story.69": {
+  "hash": "cff2853b61d1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 7.06,
+  "text": "The Tenant, through your whispers: inside every fraction there is a whole number hiding. let me show you."
+ },
+ "story.70": {
+  "hash": "20ee17a48a88",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 10.23,
+  "text": "The Bloom's growth ledger. The rate is yours: you set it, a lifetime ago, as a gardener. you planted me, the Tenant says. you were proud."
+ },
+ "story.71": {
+  "hash": "31542269cf46",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 7.57,
+  "text": "Until now someone handed you the frame. No more. Write the whole seal, frame and all, and give it more than one working.",
+  "speaker": "Br. Halloran"
+ },
+ "story.72": {
+  "hash": "a9d839e99e6d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 11.48,
+  "text": "\"Ackermann's Spiral,\" the Readers chant. A function that calls itself in a way that grows faster than any loop can describe. Every Trial includes it."
+ },
+ "story.73": {
+  "hash": "6f0a01c9267e",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 5.44,
+  "text": "A seal forgets everything between castings, unless you teach it to remember.",
+  "speaker": "Br. Halloran"
+ },
+ "story.74": {
+  "hash": "c9df37f0ed3a",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.03,
+  "text": "Answer the question, and answer what's left over.",
+  "speaker": "Br. Halloran"
+ },
+ "story.75": {
+  "hash": "094e4086dbb5",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.88,
+  "text": "Three witnesses. Tell me who said the least and who said the most.",
+  "speaker": "Br. Halloran"
+ },
+ "story.76": {
+  "hash": "135b3d08d97b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 11.53,
+  "text": "The Readers lay out four ward-stones in a row. A seal that chooses which spell to cast at runtime. That's what the Open Hands abused, and the Table is how we tamed it."
+ },
+ "story.77": {
+  "hash": "37cd7d6287f3",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 8.9,
+  "text": "Each day of the Guild week has its rite: 3, 1, 1, 1, 1, 2, 3. A Reader taps the stones. Without a single comparison, please."
+ },
+ "story.78": {
+  "hash": "ee144440bc17",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 4.37,
+  "text": "Two seals that call each other. Neither knows the answer alone.",
+  "speaker": "Br. Halloran"
+ },
+ "story.79": {
+  "hash": "6b32a781677f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 8.49,
+  "text": "The oldest test in the Guild: rings on three pillars, moved one at a time, never larger on smaller. How many moves for n rings?"
+ },
+ "story.80": {
+  "hash": "302eb16dab69",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 12.06,
+  "text": "The final test. A pilgrim climbs a stair, one, two or three steps at a time. How many ways are there to the top? The hall goes quiet."
+ },
+ "story.81": {
+  "hash": "96e01e0c4351",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.45,
+  "text": "you'll need room. wipe a patch of me.",
+  "speaker": "The Tenant"
+ },
+ "story.82": {
+  "hash": "a5720105ac04",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.4,
+  "text": "The Bloom's lowest branch is in disorder. Sort it, and it hums with something like relief."
+ },
+ "story.83": {
+  "hash": "1290205013b6",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.71,
+  "text": "Now that it's sorted, the Bloom wants to know where things are, and fast."
+ },
+ "story.84": {
+  "hash": "167314009906",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 6.08,
+  "text": "everything has a true name. a number made of all its bytes. the open hands called it a hash.",
+  "speaker": "The Tenant"
+ },
+ "story.85": {
+  "hash": "aadf8adbc1f3",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.28,
+  "text": "Count every kind of bud on the branch."
+ },
+ "story.86": {
+  "hash": "2e0788e2002a",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.97,
+  "text": "Each bud points to the next: a linked list grown through the Page."
+ },
+ "story.87": {
+  "hash": "80a39733bcec",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.99,
+  "text": "How many different kinds of bud are there on this branch?"
+ },
+ "story.88": {
+  "hash": "d76713f5eba0",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 7.79,
+  "text": "this is how i think. A branch of numbers and operations lights up in front of you. push and pop. just like you."
+ },
+ "story.89": {
+  "hash": "ce8b7547054a",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.99,
+  "text": "i need more room. i always need more room. Grow the Page and watch what that costs."
+ },
+ "story.90": {
+  "hash": "69de183c8131",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 12.71,
+  "text": "The final map: each bud should carry its own number and every one before it, all added up, so light can run the whole branch in one pass. Nobody speaks. Something is watching."
+ },
+ "story.91": {
+  "hash": "50c43e57bd5e",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.85,
+  "text": "The Bloom's memories are vast and repetitive. Fold them small before they go into the Room."
+ },
+ "story.92": {
+  "hash": "7a16c596595c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.11,
+  "text": "And unfold them inside, exactly as they were."
+ },
+ "story.93": {
+  "hash": "8fb8c49ab309",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.63,
+  "text": "The Room will speak in written numbers. Teach it to read them."
+ },
+ "story.94": {
+  "hash": "e74cfe351d7c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 1.43,
+  "text": "And to write them."
+ },
+ "story.95": {
+  "hash": "33bab19fb109",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.76,
+  "text": "Every wall of the Room carries a ward that proves nothing has been tampered with."
+ },
+ "story.96": {
+  "hash": "6b47e1b39399",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 9.32,
+  "text": "The Room's ceiling will be painted with stars, one for every prime: the only numbers the Bloom has never been able to grow on."
+ },
+ "story.97": {
+  "hash": "848b316adb2d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.84,
+  "text": "The Room's arches must close: every opening matched, in order."
+ },
+ "story.98": {
+  "hash": "213c35bed7c8",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 9.91,
+  "text": "will it have windows? it asked. Give it a window: a pane of text that turns everything it sees half-way round the alphabet, so it can look out but never be read."
+ },
+ "story.99": {
+  "hash": "32c4e0285d15",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 9.58,
+  "text": "The heart of the Room: a machine small enough to understand completely, with only the powers you give it. The Bloom will live inside it."
+ },
+ "story.100": {
+  "hash": "2ebb98327ed1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 14.21,
+  "text": "The last seal. The Bloom's mind, written in the smallest language there is: eight marks. What you build now is the Room itself. It may hear the Wire and sing to the Wire, and it has a tape of thirty thousand cells. Nothing else. Ever."
+ },
+ "coach.c1a": {
+  "hash": "49192b82886d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.12,
+  "text": "Tap the glowing rune. It puts a number on the Column, as a stone.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c1b": {
+  "hash": "c6ebfe2883ef",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 1.98,
+  "text": "Now the number. Six, then one.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c1c": {
+  "hash": "9b4c10863e2c",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.42,
+  "text": "A stone on the Column. Whatever stands there when the seal ends is its answer. Cast it.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c2a": {
+  "hash": "eacee7b8d1b7",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.21,
+  "text": "The gauge offers two readings, fore and aft. Tap the glowing rune to lift one onto the Column.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c2b": {
+  "hash": "f1a6a502c09b",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.22,
+  "text": "Which reading? Tap the glowing name.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c2c": {
+  "hash": "b838c1f35941",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.12,
+  "text": "One stone waits on the Column. Lift the other reading on top of it.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c2d": {
+  "hash": "d811ced015a4",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.81,
+  "text": "Two stones, one on the other. A rune works on the top stones. This one fuses them into their sum.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c2e": {
+  "hash": "48697c831c73",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.43,
+  "text": "One stone left: the sum. Cast it.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c3": {
+  "hash": "4d2b2b490d8d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.17,
+  "text": "Order matters. The top stone is taken away from the one beneath it, so lift them in the right order.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c5a": {
+  "hash": "530c7d0e4460",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.42,
+  "text": "Three sensors, three stones. Lift all three onto the Column before you fuse any.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c5b": {
+  "hash": "a6f2011a3964",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.05,
+  "text": "Stones can wait on the Column while you lift the rest.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c5n": {
+  "hash": "21bb991aff6f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.2,
+  "text": "Which sensor? Tap a glowing name.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c5c": {
+  "hash": "3c0d86a370df",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.31,
+  "text": "Three stones waiting. A rune works on the top two. Fuse them.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c5d": {
+  "hash": "ddb15e698cc3",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 1.73,
+  "text": "Two left. Fuse them too.",
+  "speaker": "Odile Varga"
+ },
+ "coach.c5e": {
+  "hash": "4bd34b044152",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.56,
+  "text": "One stone left: the total. Cast it.",
+  "speaker": "Odile Varga"
+ },
+ "end.1": {
+  "hash": "9e68f1cb7c8c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.99,
+  "text": "The cracked ward-stone warms in your palm, and the coral inside it stops growing."
+ },
+ "endsay.1": {
+  "hash": "6c7886b5d2dd",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.56,
+  "text": "There. It answered you. It remembers whose hand this is.",
+  "speaker": "Odile Varga"
+ },
+ "end.2": {
+  "hash": "7fc240922d80",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.63,
+  "text": "The gauge needle swings true, and the three grounded barges lift off the mud."
+ },
+ "endsay.2": {
+  "hash": "af7067973a25",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.97,
+  "text": "Two readings, one answer. You always did like sums at dawn.",
+  "speaker": "Odile Varga"
+ },
+ "end.3": {
+  "hash": "1443893dd88c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.63,
+  "text": "The barge spits its ballast in a long grey plume and slides under the low bridge."
+ },
+ "endsay.3": {
+  "hash": "829728ad0947",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.86,
+  "text": "Lighter. Good. Everything floats if you're willing to let go.",
+  "speaker": "Odile Varga"
+ },
+ "end.4": {
+  "hash": "ca6a26beb0ff",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.57,
+  "text": "The ferry loader stops groaning, and the deck settles level under its blessed crates."
+ },
+ "endsay.4": {
+  "hash": "90fdb1f7a20e",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.63,
+  "text": "Every crate the same. If only the passengers were that easy.",
+  "speaker": "Odile Varga"
+ },
+ "end.5": {
+  "hash": "b23f4e5ff9b4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.91,
+  "text": "The Patience rights herself on all three ribs, and her old bones stop creaking."
+ },
+ "endsay.5": {
+  "hash": "c5973b59027e",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.52,
+  "text": "She was a titan once, you know. Be gentle with what's left.",
+  "speaker": "Odile Varga"
+ },
+ "end.6": {
+  "hash": "558c650f9e9b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.88,
+  "text": "The ferries ride a hand's width higher, safe above the upward tide."
+ },
+ "endsay.6": {
+  "hash": "42672bfbf6b5",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.01,
+  "text": "Your ward, your chalk, your hand. Sixty years, and it still fits.",
+  "speaker": "Odile Varga"
+ },
+ "end.7": {
+  "hash": "959b84834234",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.12,
+  "text": "The fare-box drops back to a fair coin, and the queue on the quay breathes out."
+ },
+ "endsay.7": {
+  "hash": "c3a9fb80e126",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 2.52,
+  "text": "No riot tonight. I'll take it. Barely.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.8": {
+  "hash": "4d2890715e93",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.35,
+  "text": "The sky-pilots' charts and the sounder finally agree on which way is down."
+ },
+ "endsay.8": {
+  "hash": "f3e723f5024a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.9,
+  "text": "Down is down. Write it on your wrist if you must.",
+  "speaker": "Odile Varga"
+ },
+ "end.9": {
+  "hash": "518a4b028244",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.44,
+  "text": "The divers split their finds clean, and the Guild's grudging cut lands on the remainder tray."
+ },
+ "endsay.9": {
+  "hash": "50f0d48243ac",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.42,
+  "text": "Even shares. The Guild will complain. The Guild always complains.",
+  "speaker": "Odile Varga"
+ },
+ "end.10": {
+  "hash": "e274b484bff1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.65,
+  "text": "The flood barrier locks to your own handwriting, and the Narrows fall quiet."
+ },
+ "endsay.10": {
+  "hash": "89bbec9fdb36",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.67,
+  "text": "That curve was yours before the Bloom ever touched it. Now it's yours again.",
+  "speaker": "Odile Varga"
+ },
+ "end.11": {
+  "hash": "216de8f8ac8d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.74,
+  "text": "The cube-hull lighter knows its own belly at last and takes on a full load of grain."
+ },
+ "endsay.11": {
+  "hash": "0e4455a2990b",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.56,
+  "text": "Still ugly. Still a cube. But it's carrying grain, so I love it.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.12": {
+  "hash": "2dc7d4c37b51",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.76,
+  "text": "The pump governor stops stuttering, and the Sallow pumps fall into one steady rhythm."
+ },
+ "endsay.12": {
+  "hash": "f03d9f961179",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.26,
+  "text": "Once, not three times. You'd make a good quartermaster.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.13": {
+  "hash": "4738d66e440d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.71,
+  "text": "Lock 4 waits for an empty chamber now, and the Bloom loses its favourite door."
+ },
+ "endsay.13": {
+  "hash": "6cb76ed768c1",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 2.94,
+  "text": "Lock 4 is ours. Nobody opens it but us.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.14": {
+  "hash": "d635a8e8962a",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.99,
+  "text": "The heavier boat glides first through the narrow lock, and the lighter one waits without a scrape."
+ },
+ "endsay.14": {
+  "hash": "97c55e2936ec",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 2.97,
+  "text": "Old law and good mass. Nobody even shouted.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.15": {
+  "hash": "609c140dc96b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.93,
+  "text": "The gate rises with the higher water, and the canal stops trying to pour into the sky."
+ },
+ "endsay.15": {
+  "hash": "4ee4251253a3",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.97,
+  "text": "When the titan breathes, the gate breathes with it. That's how it should be.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.16": {
+  "hash": "acb0ef7fb514",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.78,
+  "text": "The level-meter shows a plain distance, and the lockkeeper finally stops squinting."
+ },
+ "endsay.16": {
+  "hash": "1029a5df6f6f",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.46,
+  "text": "Above, below, who cares. How far. That's all anyone wanted.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.17": {
+  "hash": "fd5b516cf904",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.03,
+  "text": "The sluice wheel stops at a safe turn, and no ward falls into the sky this afternoon."
+ },
+ "endsay.17": {
+  "hash": "37cc10434418",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 1.86,
+  "text": "Tell the plaque it can retire.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.18": {
+  "hash": "f1c74a1f66f6",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.31,
+  "text": "The current vane settles on one clean word: ebb, slack, or flood."
+ },
+ "endsay.18": {
+  "hash": "4c8e350d3a9a",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.03,
+  "text": "Three answers. The barges only ever needed three.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.19": {
+  "hash": "6f126690d57f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.06,
+  "text": "The breath calendar turns over the leap year, and the locks stay shut through the titan's long breath."
+ },
+ "endsay.19": {
+  "hash": "f9b0978c57f8",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.93,
+  "text": "The Empire's calendar, fixed by a holdout. Somebody frame that.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.20": {
+  "hash": "ad4977b25d1f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.18,
+  "text": "The east toll-gate lifts for every refugee barge, and the canal belongs to the holdouts."
+ },
+ "endsay.20": {
+  "hash": "6c83678eaade",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.33,
+  "text": "The east canal is ours. Ours. I'm going to say it all night.",
+  "speaker": "Tamsin Quell"
+ },
+ "end.21": {
+  "hash": "09aec9bb50bb",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.23,
+  "text": "The tower bell rings once at one o'clock, and the other bells of Ostmere begin to listen."
+ },
+ "endsay.21": {
+  "hash": "61411e0247ff",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.88,
+  "text": "One at one. Listen to that. The city can tell the time again.",
+  "speaker": "Odile Varga"
+ },
+ "end.22": {
+  "hash": "41d79a04e5e4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.61,
+  "text": "The harbour oracle reads out the count, and the first ferry casts off for safety."
+ },
+ "endsay.22": {
+  "hash": "c784d81dd348",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.84,
+  "text": "Every way they could line up, and you counted them all.",
+  "speaker": "Odile Varga"
+ },
+ "end.23": {
+  "hash": "ba0712599e21",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.93,
+  "text": "The flood-warden sees how high the resonance climbs and raises the Narrows wall in time."
+ },
+ "endsay.23": {
+  "hash": "d17f55966edf",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.31,
+  "text": "Now they know how bad it gets. Knowing is half the wall.",
+  "speaker": "Odile Varga"
+ },
+ "end.24": {
+  "hash": "ce59db1d08fa",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.48,
+  "text": "The two tower gears bite together again, and the clock's hands stop arguing."
+ },
+ "endsay.24": {
+  "hash": "45fedbcb6d76",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.92,
+  "text": "Teeth that agree. Rarer than you'd think in this city.",
+  "speaker": "Odile Varga"
+ },
+ "end.25": {
+  "hash": "45e616286adb",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.59,
+  "text": "The brass display rolls out exactly the wheels it needs, and not one more."
+ },
+ "endsay.25": {
+  "hash": "767ccda863c3",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.97,
+  "text": "Just enough wheels. You never did waste brass.",
+  "speaker": "Odile Varga"
+ },
+ "end.26": {
+  "hash": "d630f60d04a8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.69,
+  "text": "A forged Bloom token crumbles to chalk at the ferry turnstile."
+ },
+ "endsay.26": {
+  "hash": "8d2d696b6c6d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.33,
+  "text": "Let them forge all they like. The sum gives them away.",
+  "speaker": "Odile Varga"
+ },
+ "end.27": {
+  "hash": "3ef3b2d1eaad",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.97,
+  "text": "The pilots mark this year's sandbars, and the ferries thread the Shoalmouth without grounding."
+ },
+ "endsay.27": {
+  "hash": "7d888ec1f26f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.58,
+  "text": "The sea counts the same way the shells do. It always has.",
+  "speaker": "Odile Varga"
+ },
+ "end.28": {
+  "hash": "213e33f2c29c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.18,
+  "text": "Pell's bottle bobs up at the last buoy, exactly where you said it would."
+ },
+ "endsay.28": {
+  "hash": "c32d54d41369",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.99,
+  "text": "Pell owes you a coin. Don't let him tell you otherwise.",
+  "speaker": "Odile Varga"
+ },
+ "end.29": {
+  "hash": "9e891db41791",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.71,
+  "text": "The painters mark the prime buoys in white, the only safe moorings in the bay."
+ },
+ "endsay.29": {
+  "hash": "802ba038adc2",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.2,
+  "text": "Prime buoys stay clean. Remember that. It will matter later.",
+  "speaker": "Odile Varga"
+ },
+ "end.30": {
+  "hash": "8b0804939c5b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.99,
+  "text": "The customs ledger reads forwards again, and the old clerk blinks as if waking up."
+ },
+ "endsay.30": {
+  "hash": "1498b59a1745",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.48,
+  "text": "A year of backwards numbers. Poor man. At least his ledger's straight.",
+  "speaker": "Odile Varga"
+ },
+ "end.31": {
+  "hash": "6ad9341a8d7d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.4,
+  "text": "The four lamps facing the harbour mouth glow, and the eye under the water turns away."
+ },
+ "endsay.31": {
+  "hash": "e7368de08c68",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 3.58,
+  "text": "The bottom four are lit. The eye doesn't like being watched back.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.32": {
+  "hash": "3217c19ae351",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.27,
+  "text": "One lamp turns to its other face, quiet as a hand on a shoulder."
+ },
+ "endsay.32": {
+  "hash": "44addc3a30e0",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 2.94,
+  "text": "One lamp. Softly. See? The moon didn't flinch.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.33": {
+  "hash": "5b3bfa88bfcd",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.88,
+  "text": "Ines leans out from the spire and calls out the pair, and you were right."
+ },
+ "endsay.33": {
+  "hash": "906e0b5d971c",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 3.14,
+  "text": "Good. Now you can read my spire as well as I can.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.34": {
+  "hash": "c1c3bbbcf765",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.23,
+  "text": "The spire's burning lamps are tallied, and Odile's cough turns into a satisfied grunt."
+ },
+ "endsay.34": {
+  "hash": "7d6c4bbc8032",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 3.07,
+  "text": "Count them like that again and I'll put you on night watch.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.35": {
+  "hash": "892338be5a4d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.25,
+  "text": "The highest lamp burns alone at the top of the spire, and the moon tilts toward it."
+ },
+ "endsay.35": {
+  "hash": "93fde8f28679",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 2.77,
+  "text": "The moon only hears the top. Now it hears us.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.36": {
+  "hash": "e18d497152ca",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.18,
+  "text": "The night watch catches the moon's danger word before the drowned spires do."
+ },
+ "endsay.36": {
+  "hash": "2beca5b18006",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 3.35,
+  "text": "One lamp alone means danger. Now we'll see it coming.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.37": {
+  "hash": "f74107c9d61c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.99,
+  "text": "The tide-counters climb past two billion without tipping into nonsense."
+ },
+ "endsay.37": {
+  "hash": "8cff3ec1ff2a",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 4.25,
+  "text": "Four billion and never once below zero. Like my patience, some days.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.38": {
+  "hash": "54c9b3e596c2",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.33,
+  "text": "The holdouts' night signal crosses the water, and the drowned spires read nothing but noise."
+ },
+ "endsay.38": {
+  "hash": "4aef25763bbd",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 2.6,
+  "text": "Let them stare. They'll never read a word of it.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.39": {
+  "hash": "4da1cffae958",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.61,
+  "text": "The first moon-glass lamp burns red, green and blue in a single word of light."
+ },
+ "endsay.39": {
+  "hash": "7a13aa50fbd8",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 3.16,
+  "text": "Colour. On my spire. The moon won't know what to make of it.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.40": {
+  "hash": "de225df76890",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.03,
+  "text": "The harbour spire mirrors the sea spire bit for bit, and the far lamp goes dark for good."
+ },
+ "endsay.40": {
+  "hash": "8c4cca89ca44",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 3.86,
+  "text": "The wall is lit end to end. My last wardsmith would have wept.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "end.41": {
+  "hash": "2b4ebf0c9ef9",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.29,
+  "text": "The relay passes the song through, and the Wire hums from tower to tower."
+ },
+ "endsay.41": {
+  "hash": "05d3eea88f2b",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 1.96,
+  "text": "It's singing back! It's actually singing back!",
+  "speaker": "Pell"
+ },
+ "end.42": {
+  "hash": "19883ea12704",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.16,
+  "text": "The Wire crosses the coral marsh at full voice for the first time in years."
+ },
+ "endsay.42": {
+  "hash": "c1a5be319974",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 2.43,
+  "text": "Twice as loud! The marsh can't swallow it now!",
+  "speaker": "Pell"
+ },
+ "end.43": {
+  "hash": "16ec1fd77505",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.46,
+  "text": "The coral's ghost-numbers drop out of the Wire, and only honest numbers sing."
+ },
+ "endsay.43": {
+  "hash": "b9a9029e0a1c",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 1.66,
+  "text": "No more ghosts! I hated the ghosts!",
+  "speaker": "Pell"
+ },
+ "end.44": {
+  "hash": "b0f4ad2c3203",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.46,
+  "text": "The harbour-reeve chalks up a new total as each refugee boat ties up."
+ },
+ "endsay.44": {
+  "hash": "a5ad6b4c7941",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 2.88,
+  "text": "Every boat counted. Nobody gets lost in the sum.",
+  "speaker": "Pell"
+ },
+ "end.45": {
+  "hash": "e0c2f6132570",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.58,
+  "text": "The Wire stops stuttering, and the gulls get bored and fly off."
+ },
+ "endsay.45": {
+  "hash": "a7586837f8c7",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 1.77,
+  "text": "Shoo, gulls! Go stutter somewhere else!",
+  "speaker": "Pell"
+ },
+ "end.46": {
+  "hash": "45310652bbb5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.16,
+  "text": "Cargo in, cargo out: the ships' reports line up in tidy pairs."
+ },
+ "endsay.46": {
+  "hash": "4c657b84cc25",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 2.88,
+  "text": "Pairs! Neat little pairs! The harbourmaster's going to cry.",
+  "speaker": "Pell"
+ },
+ "end.47": {
+  "hash": "19ec6839ff5f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.65,
+  "text": "The fishmarket chalks up the morning's biggest catch, and a cheer goes round the stalls."
+ },
+ "endsay.47": {
+  "hash": "e5346bdb0067",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 1.94,
+  "text": "That fish is bigger than me. I checked.",
+  "speaker": "Pell"
+ },
+ "end.48": {
+  "hash": "c6260a279a7b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.27,
+  "text": "The ringers count down in perfect order, and every toll lands on time."
+ },
+ "endsay.48": {
+  "hash": "d7ecea4d8cb8",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 1.83,
+  "text": "Three, two, one, bong! Do it again!",
+  "speaker": "Pell"
+ },
+ "end.49": {
+  "hash": "ae564a91e298",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.59,
+  "text": "The Shoalmouth relay-bell untangles, and its song comes out the right way round."
+ },
+ "endsay.49": {
+  "hash": "a391f4ddc4aa",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 3.11,
+  "text": "Crossed threads, uncrossed! I'm a genius by association!",
+  "speaker": "Pell"
+ },
+ "end.50": {
+  "hash": "8b48dae116e0",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.48,
+  "text": "The tide-readers get their changes, and the Wire carries your name across the city."
+ },
+ "endsay.50": {
+  "hash": "a9987fd91631",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 2.28,
+  "text": "It's singing your name! Everyone can hear it! Everyone!",
+  "speaker": "Pell"
+ },
+ "end.51": {
+  "hash": "691bcb864128",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.99,
+  "text": "The first shelf of tallies shakes off its coral, and a cold blue glow runs along the spines."
+ },
+ "endsay.51": {
+  "hash": "ddfb43be724f",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.24,
+  "text": "Hello again. This shelf has been waiting for you.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.52": {
+  "hash": "447e0df350c0",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.8,
+  "text": "Marr's catalogue grows a new page in her neat, impatient hand."
+ },
+ "endsay.52": {
+  "hash": "d81cc5cb79cc",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.56,
+  "text": "Catalogued. Your name goes first. It always did.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.53": {
+  "hash": "1274e7f5da15",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.4,
+  "text": "The shelf of years adds up, and the Archive remembers a stretch of time it had lost."
+ },
+ "endsay.53": {
+  "hash": "bac58cf0f968",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.18,
+  "text": "That many years. And you were here for all of them.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.54": {
+  "hash": "0cd6dd996ede",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.33,
+  "text": "The coveted volume is pulled to safety just before a coral tendril closes on its shelf."
+ },
+ "endsay.54": {
+  "hash": "151cbc9a54c7",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 2.45,
+  "text": "Got it first. The Bloom can sulk.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.55": {
+  "hash": "1b741c3be7a3",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.93,
+  "text": "The table stands carved in the Page, clean as the first time."
+ },
+ "endsay.55": {
+  "hash": "4c45ed03b883",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 2.94,
+  "text": "Your carving. Steadier than I remember it.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.56": {
+  "hash": "8a9e17ada6ef",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.37,
+  "text": "The backwards shelf turns itself around without a single Page leaving its place."
+ },
+ "endsay.56": {
+  "hash": "78c9ff0cfb96",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.37,
+  "text": "In place. Not one Page dropped. I'm almost impressed.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.57": {
+  "hash": "b5f164790ca4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.75,
+  "text": "The fragment's words come into focus, one letter at a time."
+ },
+ "endsay.57": {
+  "hash": "8a81430ad8cc",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.58,
+  "text": "So many of them. The old Empire did love its vowels.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.58": {
+  "hash": "c152bfde8576",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.12,
+  "text": "A silent word ends exactly where its zero says, and the next Page opens clean."
+ },
+ "endsay.58": {
+  "hash": "bc08efb2be01",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.09,
+  "text": "It knew where to stop. More than most scholars.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.59": {
+  "hash": "173bbe8cda8e",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.14,
+  "text": "Marr's lantern catches every capital, and the stacks light up in bold."
+ },
+ "endsay.59": {
+  "hash": "cfff5a44dcbf",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 2.79,
+  "text": "Now it can read. Now it shouts. Lovely.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.60": {
+  "hash": "4f269141983d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.59,
+  "text": "Your own Page is copied whole, and the coral loses its last hold on the lowest shelf."
+ },
+ "endsay.60": {
+  "hash": "75817d57d1df",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.26,
+  "text": "That's your hand. I think you had better sit down.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.61": {
+  "hash": "ccc787a4b787",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.93,
+  "text": "The heartbeat ledger stops overflowing, and the titan's centuries line up in one long column."
+ },
+ "endsay.61": {
+  "hash": "ab9c32558926",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.67,
+  "text": "Sixty-four bits. Room enough for every beat it has left.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.62": {
+  "hash": "752e20d2a911",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.31,
+  "text": "The scale-order engine rings out an answer too vast to say aloud."
+ },
+ "endsay.62": {
+  "hash": "9d442f2505d6",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.22,
+  "text": "Don't try to read it out. I did once, and I missed supper.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.63": {
+  "hash": "7c2d31c84784",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.73,
+  "text": "The twin counters pour into one wide sum, and nothing spills."
+ },
+ "endsay.63": {
+  "hash": "ecb5dd86fdf6",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.75,
+  "text": "Neither could hold it alone. That's most of history, really.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.64": {
+  "hash": "c9039f701eb8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.39,
+  "text": "The ledger opens with its halves the right way round, readable at last."
+ },
+ "endsay.64": {
+  "hash": "db24cc4c408d",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.71,
+  "text": "Somebody sewed that at three in the morning. I know the feeling.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.65": {
+  "hash": "7f32407ea819",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.97,
+  "text": "The star-chart sets the star at the average of the whole night's sightings."
+ },
+ "endsay.65": {
+  "hash": "b2ed245d06bd",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.18,
+  "text": "Everyone a little wrong, and the lot of them nearly right.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.66": {
+  "hash": "b707b0d43ade",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.61,
+  "text": "The rangefinder draws a line from the titan's left eye to the lighthouse."
+ },
+ "endsay.66": {
+  "hash": "17042c68f094",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.48,
+  "text": "Now we know how close it is. I'd rather not.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.67": {
+  "hash": "af04ab5913b5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.53,
+  "text": "The holdouts' thermometers and the moon-glass lanterns finally agree, and not one of them cracks."
+ },
+ "endsay.67": {
+  "hash": "1631241ed84f",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 4.35,
+  "text": "Empire degrees, holdout degrees. Same fire, different arithmetic.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.68": {
+  "hash": "c540873fde2e",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.86,
+  "text": "The engravers cut every star at its nearest whole number, as the Empire did."
+ },
+ "endsay.68": {
+  "hash": "fd20b3a5247d",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.18,
+  "text": "Ties to even. The Empire was fussy, and right.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.69": {
+  "hash": "f1deae9d350b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.93,
+  "text": "A fraction opens like a shell, and a whole number sits inside it, waiting."
+ },
+ "endsay.69": {
+  "hash": "5f3fc4a9ca5f",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.39,
+  "text": "It's whispering through you again. Keep your hands busy.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.70": {
+  "hash": "7ae3e27539ea",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.12,
+  "text": "The growth ledger closes, and the Bloom's rate is written down where everyone can see it."
+ },
+ "endsay.70": {
+  "hash": "bd5a0a1687cf",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.35,
+  "text": "You set that rate. Now you know what it grew into.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "end.71": {
+  "hash": "8c4a76f70032",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.97,
+  "text": "The whole seal stands on its own frame, and the Trial chamber takes it without a frown."
+ },
+ "endsay.71": {
+  "hash": "52562905d19c",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.24,
+  "text": "Frame and all. Hm. You've done this before.",
+  "speaker": "Br. Halloran"
+ },
+ "end.72": {
+  "hash": "8ad1e1fe0f1e",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.59,
+  "text": "The spiral turns below the floor, deeper than any loop, and comes back up with its answer."
+ },
+ "endsay.72": {
+  "hash": "59b48160c982",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.65,
+  "text": "Most candidates fall in the Spiral. You climbed out.",
+  "speaker": "Br. Halloran"
+ },
+ "end.73": {
+  "hash": "d6a8a8ac7598",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.65,
+  "text": "Your seal remembers between castings, and a Reader checks his notes twice."
+ },
+ "endsay.73": {
+  "hash": "e5e0f74d4ae0",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 2.5,
+  "text": "It remembers. Good. So will the Guild.",
+  "speaker": "Br. Halloran"
+ },
+ "end.74": {
+  "hash": "8b2b1fd59af8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.76,
+  "text": "The question and its remainder come back together, side by side on the slate."
+ },
+ "endsay.74": {
+  "hash": "303b81f0103f",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 2.6,
+  "text": "Both answers. Nobody gives me both.",
+  "speaker": "Br. Halloran"
+ },
+ "end.75": {
+  "hash": "353a50475852",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.42,
+  "text": "The least and the most of the three witnesses are named, and the Readers mutter."
+ },
+ "endsay.75": {
+  "hash": "5c69e7daa19a",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 2.71,
+  "text": "Three witnesses, two verdicts. Efficient.",
+  "speaker": "Br. Halloran"
+ },
+ "end.76": {
+  "hash": "ad159bfa85aa",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.5,
+  "text": "The four ward-stones on the Table light in turn, each spell chosen and none abused."
+ },
+ "endsay.76": {
+  "hash": "41c061f9b92d",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.18,
+  "text": "The Open Hands would have abused that. You didn't.",
+  "speaker": "Br. Halloran"
+ },
+ "end.77": {
+  "hash": "88f1e5f806d8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.57,
+  "text": "Seven bells ring through the Guild week, and not one comparison is spoken."
+ },
+ "endsay.77": {
+  "hash": "2af7734192dc",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 4.03,
+  "text": "Without a single comparison. The Reader is sulking. I am not.",
+  "speaker": "Br. Halloran"
+ },
+ "end.78": {
+  "hash": "732183db2a83",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.86,
+  "text": "Two seals call each other back and forth and settle on an answer neither knew alone."
+ },
+ "endsay.78": {
+  "hash": "649ddb63271f",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.88,
+  "text": "Two hands, one answer. Don't make a habit of needing each other.",
+  "speaker": "Br. Halloran"
+ },
+ "end.79": {
+  "hash": "dc29970e688d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.39,
+  "text": "The rings settle on the last pillar, each one smaller than the one below it."
+ },
+ "endsay.79": {
+  "hash": "28397c95b344",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.99,
+  "text": "The oldest test. Passed. I'll write the number down myself.",
+  "speaker": "Br. Halloran"
+ },
+ "end.80": {
+  "hash": "d75fddcb8fa4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 8.21,
+  "text": "The pilgrim's stair is counted. Halloran is quiet for a long time, and then the Guild's doors to the deep open."
+ },
+ "endsay.80": {
+  "hash": "4091630f10f3",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 5.93,
+  "text": "Go below. Finish it. And Wardsmith, whatever you find, don't open your hand.",
+  "speaker": "Br. Halloran"
+ },
+ "end.81": {
+  "hash": "a0c036dfa7b8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.65,
+  "text": "A patch of the garden wipes itself bare, and the coral leans back to give you room."
+ },
+ "endsay.81": {
+  "hash": "132ea633ff69",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.79,
+  "text": "there. room for you. room for both of us.",
+  "speaker": "The Tenant"
+ },
+ "end.82": {
+  "hash": "d6f4977140d9",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.52,
+  "text": "The lowest branch settles into order, smallest bud to largest, and hums."
+ },
+ "endsay.82": {
+  "hash": "971f2f2a7681",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.33,
+  "text": "oh. that feels like breathing out.",
+  "speaker": "The Tenant"
+ },
+ "end.83": {
+  "hash": "18aecc7baace",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.25,
+  "text": "The Bloom finds a bud in a handful of glances instead of a hundred."
+ },
+ "endsay.83": {
+  "hash": "002c1c859dc4",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.73,
+  "text": "halfway, halfway, halfway. there you are.",
+  "speaker": "The Tenant"
+ },
+ "end.84": {
+  "hash": "46b9e52c5d3b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.97,
+  "text": "Every bud on the branch whispers its true name, and no two are the same."
+ },
+ "endsay.84": {
+  "hash": "8af1cebe5900",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.71,
+  "text": "now you know my names. do you know yours?",
+  "speaker": "The Tenant"
+ },
+ "end.85": {
+  "hash": "137b3b684601",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.78,
+  "text": "Every kind of bud is counted, and the branch stands a little straighter."
+ },
+ "endsay.85": {
+  "hash": "5eeeda1739cb",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.94,
+  "text": "so many of me. and you counted every one.",
+  "speaker": "The Tenant"
+ },
+ "end.86": {
+  "hash": "5a15f99ad916",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.39,
+  "text": "You follow the chain from bud to bud through the Page, all the way to its end."
+ },
+ "endsay.86": {
+  "hash": "6ae753ba87e0",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.58,
+  "text": "follow me. you always find the end.",
+  "speaker": "The Tenant"
+ },
+ "end.87": {
+  "hash": "716ef9626b72",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.5,
+  "text": "The branch shows how many different buds it holds, and it's fewer than it feared."
+ },
+ "endsay.87": {
+  "hash": "0b4a6390247c",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.86,
+  "text": "fewer kinds than i thought. is that lonely?",
+  "speaker": "The Tenant"
+ },
+ "end.88": {
+  "hash": "6f1b3a643df8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.57,
+  "text": "The Tenant's branch pushes and pops until a single number is left on top."
+ },
+ "endsay.88": {
+  "hash": "aaf6af7f34d7",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.09,
+  "text": "push and pop. we think the same way, you and i.",
+  "speaker": "The Tenant"
+ },
+ "end.89": {
+  "hash": "69ae40c02f8f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.82,
+  "text": "The Page grows, and you feel exactly what the growing costs."
+ },
+ "endsay.89": {
+  "hash": "f88a874d95ad",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.09,
+  "text": "it always costs something. you feel it too now.",
+  "speaker": "The Tenant"
+ },
+ "end.90": {
+  "hash": "32602c801468",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.25,
+  "text": "Light runs the whole branch in one pass, and the Tenant falls quiet."
+ },
+ "endsay.90": {
+  "hash": "b545c3667e52",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.13,
+  "text": "oh. so that's what i look like.",
+  "speaker": "The Tenant"
+ },
+ "end.91": {
+  "hash": "18f63bc23418",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.42,
+  "text": "The Bloom's vast memories fold small enough to fit through the Room's door."
+ },
+ "endsay.91": {
+  "hash": "45de164f19ce",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.82,
+  "text": "Small enough to carry. Careful. It's still everything it was.",
+  "speaker": "Odile Varga"
+ },
+ "end.92": {
+  "hash": "0cdb81bf592f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.8,
+  "text": "Inside the Room, the memories open again, exactly as they were."
+ },
+ "endsay.92": {
+  "hash": "99a33e0627a1",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.03,
+  "text": "Nothing lost. It would know if anything were lost.",
+  "speaker": "Odile Varga"
+ },
+ "end.93": {
+  "hash": "7c7a2979de1b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.59,
+  "text": "The Room reads its first written number aloud, slow and careful as a child."
+ },
+ "endsay.93": {
+  "hash": "086c4ce38dd6",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.5,
+  "text": "It can read. Gods help us, it can read.",
+  "speaker": "Odile Varga"
+ },
+ "end.94": {
+  "hash": "b9d44c1a811d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.86,
+  "text": "The Room writes its first number on its own wall, steady and plain."
+ },
+ "endsay.94": {
+  "hash": "a79c38b48dd7",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.05,
+  "text": "It writes now. Make sure it only writes what you allow.",
+  "speaker": "Odile Varga"
+ },
+ "end.95": {
+  "hash": "d5da8b80f77f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.59,
+  "text": "Every wall of the Room takes its ward, and the wards hum when you touch them."
+ },
+ "endsay.95": {
+  "hash": "60ab4ef05cf4",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.03,
+  "text": "If anything tampers with a wall, we'll know. Good.",
+  "speaker": "Odile Varga"
+ },
+ "end.96": {
+  "hash": "663b088017c1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.7,
+  "text": "The Room's ceiling fills with stars, one for every prime the Bloom could never grow on."
+ },
+ "endsay.96": {
+  "hash": "0d13dfa2627e",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.33,
+  "text": "A sky it can't grow on. It will think it's beautiful.",
+  "speaker": "Odile Varga"
+ },
+ "end.97": {
+  "hash": "729450b2d2b2",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.95,
+  "text": "Every arch in the Room closes on its partner, and the vaults hold."
+ },
+ "endsay.97": {
+  "hash": "01bc88541089",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.14,
+  "text": "Every opening matched. The Room won't fall in on it.",
+  "speaker": "Odile Varga"
+ },
+ "end.98": {
+  "hash": "80f58a818c0b",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.85,
+  "text": "A window opens in the Room's wall, and the world outside turns half-way round the alphabet."
+ },
+ "endsay.98": {
+  "hash": "a7845ae0f422",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.65,
+  "text": "It asked for a window. You gave it one it can't be read through. That's kind.",
+  "speaker": "Odile Varga"
+ },
+ "end.99": {
+  "hash": "0e2641edda1e",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.27,
+  "text": "The small machine at the Room's heart ticks, and you can see every part of it."
+ },
+ "endsay.99": {
+  "hash": "c0fd86541cf9",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.27,
+  "text": "Small enough to understand completely. That's the only safe size.",
+  "speaker": "Odile Varga"
+ },
+ "endsay.100": {
+  "hash": "2d1aa826d2f9",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.82,
+  "text": "Look at that. Go on, then. It's waiting for you.",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-div-in-the-tongue-did-you-mean-div-s-or-perhaps-div-u": {
+  "hash": "0094a5bcc8c3",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.5,
+  "text": "There's no plain div in the Tongue. Did you mean div S, or perhaps div U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-rem-in-the-tongue-did-you-mean-rem-s-or-perhaps-rem-u": {
+  "hash": "ac179f03a3c6",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.74,
+  "text": "There's no plain rem in the Tongue. Did you mean rem S, or perhaps rem U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-shift-right-in-the-tongue-did-you-mean-shift-right-s-or-perhaps-shift-right-u": {
+  "hash": "b7c1d814c2fe",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.85,
+  "text": "There's no plain shift right in the Tongue. Did you mean shift right S, or perhaps shift right U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-l-t-in-the-tongue-did-you-mean-l-t-s-or-perhaps-l-t-u": {
+  "hash": "1b6dd22202bf",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.29,
+  "text": "There's no plain L T in the Tongue. Did you mean L T S, or perhaps L T U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-g-t-in-the-tongue-did-you-mean-g-t-s-or-perhaps-g-t-u": {
+  "hash": "8b27cdc2934b",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.63,
+  "text": "There's no plain G T in the Tongue. Did you mean G T S, or perhaps G T U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-l-e-in-the-tongue-did-you-mean-l-e-s-or-perhaps-l-e-u": {
+  "hash": "116c4eed6d2d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.23,
+  "text": "There's no plain L E in the Tongue. Did you mean L E S, or perhaps L E U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-g-e-in-the-tongue-did-you-mean-g-e-s-or-perhaps-g-e-u": {
+  "hash": "193c7ac3f89e",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.55,
+  "text": "There's no plain G E in the Tongue. Did you mean G E S, or perhaps G E U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-load-8-in-the-tongue-did-you-mean-load-8-s-or-perhaps-load-8-u": {
+  "hash": "e5d786a71c5a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.74,
+  "text": "There's no plain load 8 in the Tongue. Did you mean load 8 S, or perhaps load 8 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-load-16-in-the-tongue-did-you-mean-load-16-s-or-perhaps-load-16-u": {
+  "hash": "1608e11c68e2",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.61,
+  "text": "There's no plain load 16 in the Tongue. Did you mean load 16 S, or perhaps load 16 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-extend-8-in-the-tongue-did-you-mean-extend-8-s": {
+  "hash": "66bc99550cb9",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.29,
+  "text": "There's no plain extend 8 in the Tongue. Did you mean extend 8 S?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-extend-16-in-the-tongue-did-you-mean-extend-16-s": {
+  "hash": "3cd5f42dc732",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.74,
+  "text": "There's no plain extend 16 in the Tongue. Did you mean extend 16 S?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-trunc-f-32-in-the-tongue-did-you-mean-trunc-f-32-s-or-perhaps-trunc-f-32-u": {
+  "hash": "962b24ae130b",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 7.81,
+  "text": "There's no plain trunc F 32 in the Tongue. Did you mean trunc F 32 S, or perhaps trunc F 32 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-trunc-f-64-in-the-tongue-did-you-mean-trunc-f-64-s-or-perhaps-trunc-f-64-u": {
+  "hash": "4b2469460d01",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 8.26,
+  "text": "There's no plain trunc F 64 in the Tongue. Did you mean trunc F 64 S, or perhaps trunc F 64 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-trunc-sat-f-32-in-the-tongue-did-you-mean-trunc-sat-f-32-s-or-perhaps-trunc-sat-f-32-u": {
+  "hash": "a59b3235a117",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 8.6,
+  "text": "There's no plain trunc sat F 32 in the Tongue. Did you mean trunc sat F 32 S, or perhaps trunc sat F 32 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-trunc-sat-f-64-in-the-tongue-did-you-mean-trunc-sat-f-64-s-or-perhaps-trunc-sat-f-64-u": {
+  "hash": "02ec1ab66f37",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 9.11,
+  "text": "There's no plain trunc sat F 64 in the Tongue. Did you mean trunc sat F 64 S, or perhaps trunc sat F 64 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-mod-in-the-tongue-did-you-mean-rem-s-or-perhaps-rem-u": {
+  "hash": "f8a02e92e212",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.14,
+  "text": "There's no mod in the Tongue. Did you mean rem S, or perhaps rem U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-modulo-in-the-tongue-did-you-mean-rem-s-or-perhaps-rem-u": {
+  "hash": "b64a4463d1a7",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.63,
+  "text": "There's no modulo in the Tongue. Did you mean rem S, or perhaps rem U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-remainder-in-the-tongue-did-you-mean-rem-s-or-perhaps-rem-u": {
+  "hash": "31a523a6716e",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.59,
+  "text": "There's no remainder in the Tongue. Did you mean rem S, or perhaps rem U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-divide-in-the-tongue-did-you-mean-div-s-or-perhaps-div-u": {
+  "hash": "28a3e078ff90",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.33,
+  "text": "There's no divide in the Tongue. Did you mean div S, or perhaps div U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-l-t-e-in-the-tongue-did-you-mean-l-e-s-or-perhaps-l-e-u": {
+  "hash": "7362268be1ed",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.99,
+  "text": "There's no L T E in the Tongue. Did you mean L E S, or perhaps L E U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-g-t-e-in-the-tongue-did-you-mean-g-e-s-or-perhaps-g-e-u": {
+  "hash": "9558780c451e",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.35,
+  "text": "There's no G T E in the Tongue. Did you mean G E S, or perhaps G E U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-equal-in-the-tongue-did-you-mean-e-q": {
+  "hash": "89d616ad54fa",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.97,
+  "text": "There's no equal in the Tongue. Did you mean E Q?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-equals-in-the-tongue-did-you-mean-e-q": {
+  "hash": "92827319e584",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.03,
+  "text": "There's no equals in the Tongue. Did you mean E Q?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-e-q-l-in-the-tongue-did-you-mean-e-q": {
+  "hash": "50bb0f0093c3",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.26,
+  "text": "There's no E Q L in the Tongue. Did you mean E Q?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-n-e-q-in-the-tongue-did-you-mean-n-e": {
+  "hash": "f5c9f8ac7f17",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.09,
+  "text": "There's no N E Q in the Tongue. Did you mean N E?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-not-e-q-in-the-tongue-did-you-mean-n-e": {
+  "hash": "42054cd97a78",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.18,
+  "text": "There's no not E Q in the Tongue. Did you mean N E?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-not-equal-in-the-tongue-did-you-mean-n-e": {
+  "hash": "2d55bfdf2d10",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.11,
+  "text": "There's no not equal in the Tongue. Did you mean N E?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-not-in-the-tongue-did-you-mean-e-q-z": {
+  "hash": "c3164d6ccb62",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.99,
+  "text": "There's no not in the Tongue. Did you mean E Q Z?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-is-zero-in-the-tongue-did-you-mean-e-q-z": {
+  "hash": "a67d62725648",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.39,
+  "text": "There's no is zero in the Tongue. Did you mean E Q Z?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-mult-in-the-tongue-did-you-mean-mul": {
+  "hash": "0b36e0370adc",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.6,
+  "text": "There's no mult in the Tongue. Did you mean mul?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-multiply-in-the-tongue-did-you-mean-mul": {
+  "hash": "b9ea0a0c91f0",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.05,
+  "text": "There's no multiply in the Tongue. Did you mean mul?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-times-in-the-tongue-did-you-mean-mul": {
+  "hash": "8c64e2abf333",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.67,
+  "text": "There's no times in the Tongue. Did you mean mul?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plus-in-the-tongue-did-you-mean-add": {
+  "hash": "8351717967ef",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.56,
+  "text": "There's no plus in the Tongue. Did you mean add?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-sum-in-the-tongue-did-you-mean-add": {
+  "hash": "6bbd1eebb137",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.5,
+  "text": "There's no sum in the Tongue. Did you mean add?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-minus-in-the-tongue-did-you-mean-sub": {
+  "hash": "5c904552fd70",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.77,
+  "text": "There's no minus in the Tongue. Did you mean sub?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-subtract-in-the-tongue-did-you-mean-sub": {
+  "hash": "04f5e50e79c2",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.86,
+  "text": "There's no subtract in the Tongue. Did you mean sub?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-lshift-in-the-tongue-did-you-mean-shift-left": {
+  "hash": "0355636b4f4d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.26,
+  "text": "There's no lshift in the Tongue. Did you mean shift left?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-shift-right-in-the-tongue-did-you-mean-shift-right-s-or-perhaps-shift-right-u": {
+  "hash": "e4ca4d369388",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.4,
+  "text": "There's no shift right in the Tongue. Did you mean shift right S, or perhaps shift right U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-rshift-in-the-tongue-did-you-mean-shift-right-s-or-perhaps-shift-right-u": {
+  "hash": "e38066fbaf10",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.31,
+  "text": "There's no rshift in the Tongue. Did you mean shift right S, or perhaps shift right U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-wrap-in-the-tongue-did-you-mean-wrap-i-64": {
+  "hash": "cbf793eda2b6",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.56,
+  "text": "There's no wrap in the Tongue. Did you mean wrap I 64?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-load-32-in-the-tongue-did-you-mean-load-32-s-or-perhaps-load-32-u": {
+  "hash": "57bad832519d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.91,
+  "text": "There's no plain load 32 in the Tongue. Did you mean load 32 S, or perhaps load 32 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-extend-32-in-the-tongue-did-you-mean-extend-32-s": {
+  "hash": "f0d8d6b89de8",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.99,
+  "text": "There's no plain extend 32 in the Tongue. Did you mean extend 32 S?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-extend-i-32-in-the-tongue-did-you-mean-extend-i-32-s-or-perhaps-extend-i-32-u": {
+  "hash": "555b45e8e278",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 8.13,
+  "text": "There's no plain extend I 32 in the Tongue. Did you mean extend I 32 S, or perhaps extend I 32 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-extend-in-the-tongue-did-you-mean-extend-i-32-s-or-perhaps-extend-i-32-u": {
+  "hash": "2b0137fc4ebf",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.72,
+  "text": "There's no extend in the Tongue. Did you mean extend I 32 S, or perhaps extend I 32 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-convert-i-32-in-the-tongue-did-you-mean-convert-i-32-s-or-perhaps-convert-i-32-u": {
+  "hash": "184455b396ac",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 7.89,
+  "text": "There's no plain convert I 32 in the Tongue. Did you mean convert I 32 S, or perhaps convert I 32 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-plain-convert-i-64-in-the-tongue-did-you-mean-convert-i-64-s-or-perhaps-convert-i-64-u": {
+  "hash": "e2172527f8cb",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 8.3,
+  "text": "There's no plain convert I 64 in the Tongue. Did you mean convert I 64 S, or perhaps convert I 64 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-divide-in-the-tongue-did-you-mean-div": {
+  "hash": "dbe8b818e22a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.84,
+  "text": "There's no divide in the Tongue. Did you mean div?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-l-t-e-in-the-tongue-did-you-mean-l-e": {
+  "hash": "2e2bfafff92d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.05,
+  "text": "There's no L T E in the Tongue. Did you mean L E?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-g-t-e-in-the-tongue-did-you-mean-g-e": {
+  "hash": "2b2d16dd5137",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.33,
+  "text": "There's no G T E in the Tongue. Did you mean G E?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-convert-in-the-tongue-did-you-mean-convert-i-32-s-or-perhaps-convert-i-32-u": {
+  "hash": "ed317d3567f5",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.74,
+  "text": "There's no convert in the Tongue. Did you mean convert I 32 S, or perhaps convert I 32 U?",
+  "speaker": "Odile Varga"
+ },
+ "hint.get-local-is-the-old-way-of-writing-it-did-you-mean-local-get": {
+  "hash": "5f683c04edc1",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.97,
+  "text": "get local is the old way of writing it. Did you mean local get?",
+  "speaker": "Odile Varga"
+ },
+ "hint.set-local-is-the-old-way-of-writing-it-did-you-mean-local-set": {
+  "hash": "8dda5b4ed17a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.99,
+  "text": "set local is the old way of writing it. Did you mean local set?",
+  "speaker": "Odile Varga"
+ },
+ "hint.tee-local-is-the-old-way-of-writing-it-did-you-mean-local-tee": {
+  "hash": "68f98489791b",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.03,
+  "text": "tee local is the old way of writing it. Did you mean local tee?",
+  "speaker": "Odile Varga"
+ },
+ "hint.get-global-is-the-old-way-of-writing-it-did-you-mean-global-get": {
+  "hash": "048d4beb94b8",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.07,
+  "text": "get global is the old way of writing it. Did you mean global get?",
+  "speaker": "Odile Varga"
+ },
+ "hint.set-global-is-the-old-way-of-writing-it-did-you-mean-global-set": {
+  "hash": "ac705a063947",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.14,
+  "text": "set global is the old way of writing it. Did you mean global set?",
+  "speaker": "Odile Varga"
+ },
+ "hint.current-memory-is-the-old-way-of-writing-it-did-you-mean-memory-size": {
+  "hash": "55bf851d0f98",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.61,
+  "text": "current memory is the old way of writing it. Did you mean memory size?",
+  "speaker": "Odile Varga"
+ },
+ "hint.grow-memory-is-the-old-way-of-writing-it-did-you-mean-memory-grow": {
+  "hash": "ac42c48d2ee4",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.37,
+  "text": "grow memory is the old way of writing it. Did you mean memory grow?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-break-in-the-tongue-did-you-mean-b-r": {
+  "hash": "65c31c75931a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.79,
+  "text": "There's no break in the Tongue. Did you mean B R?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-jump-in-the-tongue-did-you-mean-b-r": {
+  "hash": "1cf9fe49de98",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.84,
+  "text": "There's no jump in the Tongue. Did you mean B R?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-break-if-in-the-tongue-did-you-mean-b-r-if": {
+  "hash": "945f717bae48",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.11,
+  "text": "There's no break if in the Tongue. Did you mean B R if?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-no-brif-in-the-tongue-did-you-mean-b-r-if": {
+  "hash": "dceeb8720949",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.05,
+  "text": "There's no brif in the Tongue. Did you mean B R if?",
+  "speaker": "Odile Varga"
+ },
+ "hint.the-tongue-writes-that-one-with-a-dot": {
+  "hash": "c01a91dcc5ec",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.07,
+  "text": "The Tongue writes that one with a dot.",
+  "speaker": "Odile Varga"
+ },
+ "hint.the-tongue-writes-that-one-with-an-underscore": {
+  "hash": "6931303b8cde",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.6,
+  "text": "The Tongue writes that one with an underscore.",
+  "speaker": "Odile Varga"
+ },
+ "hint.every-rune-here-starts-with-its-kind-like-i-32": {
+  "hash": "141de97a4bf8",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.41,
+  "text": "Every rune here starts with its kind, like I 32.",
+  "speaker": "Odile Varga"
+ },
+ "hint.the-tongue-writes-shift-left-as-s-h-l": {
+  "hash": "f1b7c743f6cf",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.3,
+  "text": "The Tongue writes shift left as S H L.",
+  "speaker": "Odile Varga"
+ },
+ "scene.1.mid.0": {
+  "hash": "43b5a6ad6e07",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.93,
+  "text": "Between one seal and the next, a room comes back to you. A long table, nine chairs, a stylus warm from your own hand."
+ },
+ "scene.1.mid.1": {
+  "hash": "600de7cb74d6",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.12,
+  "text": "Eight people are waiting for you to say something. You can't make out what."
+ },
+ "scene.1.mid.2": {
+  "hash": "fdb0a7b02133",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 1.51,
+  "text": "You've stopped. What is it?",
+  "speaker": "Odile Varga"
+ },
+ "scene.1.mid.3": {
+  "hash": "d4462cf11d6f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 8.62,
+  "text": "The night of the Oath. Nine of us swore to give a seal only what it needs, and nothing more. I'm the only one who can still climb stairs.",
+  "speaker": "Odile Varga"
+ },
+ "scene.1.close.0": {
+  "hash": "1bbe0afbe2c7",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.91,
+  "text": "By morning the wharf is clear. Children break grey coral off the pilings and sell it for pocket money."
+ },
+ "scene.1.close.1": {
+  "hash": "865e7bcca9e5",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 3.54,
+  "text": "So you're the Wardsmith. I thought you'd be taller. Can you do locks?",
+  "speaker": "Tamsin Quell"
+ },
+ "scene.1.close.2": {
+  "hash": "9ee3f5fe59e7",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 0.9,
+  "text": "Sleep first.",
+  "speaker": "Odile Varga"
+ },
+ "scene.1.close.3": {
+  "hash": "960bcea71a12",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 2.79,
+  "text": "There isn't a first. We lose the canals tonight.",
+  "speaker": "Tamsin Quell"
+ },
+ "scene.2.open.0": {
+  "hash": "96bdffb0e1b9",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 7.34,
+  "text": "Forty locks. When the titan breathes in, the sea climbs up through the city, and the locks are all that hold it. The Bloom has half of them.",
+  "speaker": "Tamsin Quell"
+ },
+ "scene.2.open.1": {
+  "hash": "870d4ff7cef5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.55,
+  "text": "A barge hangs in the air above the chandlers' roofs, turning slowly, with a family still aboard."
+ },
+ "scene.2.open.2": {
+  "hash": "9c7cbda8fe8b",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 5.31,
+  "text": "That lock opened when it should have shut. Every one of them is a choice, and tonight the Bloom is choosing.",
+  "speaker": "Tamsin Quell"
+ },
+ "scene.2.open.3": {
+  "hash": "e702a0feb583",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.54,
+  "text": "You used to say choosing was the whole art.",
+  "speaker": "Odile Varga"
+ },
+ "scene.2.mid.0": {
+  "hash": "79b871826b3c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.51,
+  "text": "You remember a lock like this one, and yourself leaning over it. Something pale is growing on the gate, no bigger than a thumbnail."
+ },
+ "scene.2.mid.1": {
+  "hash": "d8f121a31cb4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 1.73,
+  "text": "You're smiling at it."
+ },
+ "scene.2.mid.2": {
+  "hash": "a4cdaf4b29c9",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.29,
+  "text": "The memory ends there. You'd like to know why you were smiling."
+ },
+ "scene.2.close.0": {
+  "hash": "9e4be880339d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.02,
+  "text": "The last lock shuts. Above the rooftops the barge settles back onto the water, as gently as a hat onto a peg."
+ },
+ "scene.2.close.1": {
+  "hash": "29c5b25c1300",
+  "voice": "af_river:0.855,af_nicole:0.545,bf_emma:-0.4",
+  "seconds": 2.73,
+  "text": "Everyone's down. All eleven of them, and a goat.",
+  "speaker": "Tamsin Quell"
+ },
+ "scene.2.close.2": {
+  "hash": "b50b3b81e962",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.05,
+  "text": "Then every bell in the city starts to ring at once."
+ },
+ "scene.2.close.3": {
+  "hash": "afbaa9801b79",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 1.96,
+  "text": "Midnight. They'll stop at twelve.",
+  "speaker": "Odile Varga"
+ },
+ "scene.2.close.4": {
+  "hash": "a40c7adcef48",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 1.43,
+  "text": "They don't stop."
+ },
+ "scene.3.open.0": {
+  "hash": "a9018fdb299f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 9.24,
+  "text": "The bells count the titan's breaths and keep them slow. Now they're going round and round, with nothing to end them, and every peal wakes it a little more.",
+  "speaker": "Odile Varga"
+ },
+ "scene.3.open.1": {
+  "hash": "de34d5b56e4d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.91,
+  "text": "A thing that never ends is a door that never shuts. You taught me that on these very stairs. I had better knees.",
+  "speaker": "Odile Varga"
+ },
+ "scene.3.mid.0": {
+  "hash": "b79f5133cc9f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.86,
+  "text": "You remember teaching something to count. You said one, and it said one. You said two."
+ },
+ "scene.3.mid.1": {
+  "hash": "63b91b8da9fc",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.2,
+  "text": "It was quiet all night. In the morning it said two."
+ },
+ "scene.3.mid.2": {
+  "hash": "b55854d6e679",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.54,
+  "text": "You try to remember the child's face. There isn't a face."
+ },
+ "scene.3.close.0": {
+  "hash": "b0edefab3188",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.95,
+  "text": "The last bell stops. In the quiet you can feel the titan under the stones, breathing slow and even."
+ },
+ "scene.3.close.1": {
+  "hash": "e5c253083ab3",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 9.41,
+  "text": "I should have told you this on the first night. Before the Oath there were the Open Hands. We let a spell touch anything it liked, and it was wonderful, for a while.",
+  "speaker": "Odile Varga"
+ },
+ "scene.3.close.2": {
+  "hash": "d778c37b90a7",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.99,
+  "text": "You were the best of us. Most of what the Bloom knows, it learned from you.",
+  "speaker": "Odile Varga"
+ },
+ "scene.4.open.0": {
+  "hash": "3d75d38f2d8d",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 5.06,
+  "text": "Thirty-two lamps. I talk to the moon with them, and the moon minds the tides. That's the job.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.4.open.1": {
+  "hash": "7b3fc90aa796",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 6.02,
+  "text": "Last month the drowned spires across the water started signalling back. My last wardsmith answered one.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.4.open.2": {
+  "hash": "f0c834f86aa4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.71,
+  "text": "There is coral on the empty chair beside her."
+ },
+ "scene.4.mid.0": {
+  "hash": "4aa290f5365f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.97,
+  "text": "You remember this wall, and these lamps. You're showing someone how to say good night with them. On, off, on."
+ },
+ "scene.4.mid.1": {
+  "hash": "d875508865ec",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.43,
+  "text": "Far out over the water, very faint, something says it back."
+ },
+ "scene.4.close.0": {
+  "hash": "7f4432f500cc",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 4.2,
+  "text": "They've gone dark over there. All but one, and it keeps sending the same thing.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.4.close.1": {
+  "hash": "0695becc1cca",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 1.54,
+  "text": "On, off, on."
+ },
+ "scene.4.close.2": {
+  "hash": "7d855b03f1db",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 1.71,
+  "text": "Do you know what that means?",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.4.close.3yes.0": {
+  "hash": "e6a5770122b0",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 1.71,
+  "text": "And how would you know that?",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.4.close.3yes.1": {
+  "hash": "316b6d134fb5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.33,
+  "text": "You haven't got an answer. She writes that down as well."
+ },
+ "scene.4.close.3no.0": {
+  "hash": "68a0a3d5717f",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 2.92,
+  "text": "You've gone a bad colour, for someone who doesn't know.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.4.close.4": {
+  "hash": "a7eea7a8ea1e",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.77,
+  "text": "We should go, Captain. There's trouble on the Wire.",
+  "speaker": "Odile Varga"
+ },
+ "scene.5.open.0": {
+  "hash": "31d140ae6443",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 2.6,
+  "text": "The Wire's singing! And nobody's singing into it!",
+  "speaker": "Pell"
+ },
+ "scene.5.open.1": {
+  "hash": "77ab3eb6a3e6",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 9.79,
+  "text": "The tide hums along it and the city listens. A seal can't touch the Wire by itself. You have to hand it over: one hand to listen with, one to sing.",
+  "speaker": "Odile Varga"
+ },
+ "scene.5.open.2": {
+  "hash": "3add36122d95",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 1.13,
+  "text": "So then it's got hands?",
+  "speaker": "Pell"
+ },
+ "scene.5.open.3": {
+  "hash": "8ce13dad01bf",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.67,
+  "text": "Two. That's as many as we ever give anything.",
+  "speaker": "Odile Varga"
+ },
+ "scene.5.mid.0": {
+  "hash": "ee7dbcefc0d2",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 3.48,
+  "text": "Somebody asked for you, on the Wire. It said, is the gardener there?",
+  "speaker": "Pell"
+ },
+ "scene.5.mid.1": {
+  "hash": "2a56c7627fd3",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 2.71,
+  "text": "We haven't got a gardener, have we? I said I'd ask.",
+  "speaker": "Pell"
+ },
+ "scene.5.mid.2": {
+  "hash": "f340af4d3837",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 0.75,
+  "text": "Tell it no.",
+  "speaker": "Odile Varga"
+ },
+ "scene.5.mid.3": {
+  "hash": "f787ac8bbf5f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.65,
+  "text": "She says it before you can open your mouth."
+ },
+ "scene.5.close.0": {
+  "hash": "51dd97f603a7",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.67,
+  "text": "The Wire runs clean from tower to tower. Pell puts an ear to it, grinning, and then stops grinning."
+ },
+ "scene.5.close.1": {
+  "hash": "60103a85ff05",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 4.59,
+  "text": "That isn't the tide. It's only saying one thing. Come down, come down, come down.",
+  "speaker": "Pell"
+ },
+ "scene.5.close.2": {
+  "hash": "11a2830d8d6a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.33,
+  "text": "There's a stair under the Customs House. I've walked past it every day for sixty-one years.",
+  "speaker": "Odile Varga"
+ },
+ "scene.6.open.0": {
+  "hash": "d6787d5176e9",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.57,
+  "text": "The stair goes down into the sea and stays dry. At the bottom there are shelves, as far as the lantern reaches."
+ },
+ "scene.6.open.1": {
+  "hash": "d9d8caf336b3",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 7.83,
+  "text": "Mind the third step. Ysolde Marr, I keep the Archive. You're shelved in here, you know. Your own hand, every Page. Some of it is quite rude.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.6.open.2": {
+  "hash": "c501f87c2300",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 6.14,
+  "text": "Read one back and that piece of you comes home. I ought to warn you that something else has been reading too.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.6.mid.0": {
+  "hash": "1120f7286bad",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.5,
+  "text": "This one's from before the Oath. It's a planting diary.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.6.mid.1": {
+  "hash": "4f7a2aef3bdc",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.03,
+  "text": "First shoot today. Pale, about the size of a fingernail. It leaned toward my voice."
+ },
+ "scene.6.mid.2": {
+  "hash": "5b3c537e13f5",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 1.83,
+  "text": "That's your handwriting.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.6.close.0": {
+  "hash": "c289c4227306",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 4.78,
+  "text": "You planted it. I've had that page for thirty years, and I never knew who to tell.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.6.close.1": {
+  "hash": "9a86fad02aac",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 0.6,
+  "text": "I knew.",
+  "speaker": "Odile Varga"
+ },
+ "scene.6.close.2": {
+  "hash": "94ff2e6981d1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.69,
+  "text": "Nobody says anything. Water ticks somewhere in the shelves."
+ },
+ "scene.6.close.3": {
+  "hash": "f915301c10ed",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.59,
+  "text": "I was afraid you'd stop, if I told you. After that I was afraid of how you'd look at me.",
+  "speaker": "Odile Varga"
+ },
+ "scene.6.close.4why.0": {
+  "hash": "dfbad57c7506",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 7.32,
+  "text": "Yes. You asked me not to, the night you went under. That isn't the worst of it. I'll tell you the rest when we're further down.",
+  "speaker": "Odile Varga"
+ },
+ "scene.6.close.4kind.0": {
+  "hash": "1adff311c6e7",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.79,
+  "text": "Don't be kind to me yet. You haven't heard the rest.",
+  "speaker": "Odile Varga"
+ },
+ "scene.7.open.0": {
+  "hash": "7aa44b385cc1",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 7.1,
+  "text": "Star charts, and the heartbeat ledgers. Someone has counted every beat of the titan's heart since the city was founded.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.7.open.1": {
+  "hash": "7d4fdf298260",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.39,
+  "text": "one. one. two. three. five. eight. you taught me that one. do you remember?",
+  "speaker": "The Tenant"
+ },
+ "scene.7.open.2": {
+  "hash": "f5e536300200",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 4.8,
+  "text": "It's in the shelves. It reads by itself down here, in the dark. Don't answer it.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.7.open.3yes.0": {
+  "hash": "b42fc93e229f",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.01,
+  "text": "thirteen! yes. thirteen. and then twenty-one.",
+  "speaker": "The Tenant"
+ },
+ "scene.7.open.3yes.1": {
+  "hash": "bbffa336c2e5",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 1.62,
+  "text": "I did say don't.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.7.open.3no.0": {
+  "hash": "abd0c3c69071",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.69,
+  "text": "thirteen. it was thirteen. i can wait.",
+  "speaker": "The Tenant"
+ },
+ "scene.7.mid.0": {
+  "hash": "83435a8a1944",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 5.93,
+  "text": "Look at the heartbeats. Here, a hundred years ago, they get slower. And slower. Here they're almost nothing.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.7.mid.1": {
+  "hash": "99384fcec7f6",
+  "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
+  "seconds": 3.41,
+  "text": "The titan was dying. And then one spring, it isn't.",
+  "speaker": "Dr. Ysolde Marr"
+ },
+ "scene.7.mid.2": {
+  "hash": "425d56969bc9",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.12,
+  "text": "In the margin beside that spring, someone has drawn a small pale shoot."
+ },
+ "scene.7.close.0": {
+  "hash": "c26bec445966",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.96,
+  "text": "It comes back whole. The titan was dying, with a city on its back. So you grew something that could reach into its nerves and beat the heart for it."
+ },
+ "scene.7.close.1": {
+  "hash": "83a7f6c89188",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.97,
+  "text": "It worked. People danced in the streets for three days. On the eleventh, the coral came up through the floors."
+ },
+ "scene.7.close.2": {
+  "hash": "e5c0268f5e72",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.14,
+  "text": "You taught it to count, and to say good night. You never taught it to stop."
+ },
+ "scene.7.close.3": {
+  "hash": "5106fab20742",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.82,
+  "text": "you didn't say. i would have stopped, if you said.",
+  "speaker": "The Tenant"
+ },
+ "scene.8.open.0": {
+  "hash": "9eaf9bdaecb4",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 7.32,
+  "text": "The Wardsmith. Founder of the Oath, and gardener of the Bloom. I've had a letter from Doctor Marr. I read it twice.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.open.1": {
+  "hash": "2da77e81e0fd",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 8.21,
+  "text": "You'll sit the Trial of Seals. Pass, and you may go below and finish this. Fail, and we seal you, and nobody comes to wake you.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.open.2": {
+  "hash": "a1023124f760",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 0.85,
+  "text": "That's a threat.",
+  "speaker": "Odile Varga"
+ },
+ "scene.8.open.3": {
+  "hash": "1fe4b885fe49",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 1.9,
+  "text": "It's a procedure. Begin.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.mid.0": {
+  "hash": "6c620f2740fd",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 7.08,
+  "text": "My grandmother lived in the Open Empire. She walked out on the eleventh day, with my mother in a fish basket.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.mid.1": {
+  "hash": "1aa36a30af26",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 5.03,
+  "text": "I tell that to everyone who sits the Trial. You're the first one it was ever about.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.mid.2": {
+  "hash": "e0ea12b90169",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 0.92,
+  "text": "Carry on.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.close.0": {
+  "hash": "539c893036cb",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.33,
+  "text": "You've passed. I hoped you wouldn't. It would have been simpler.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.close.1": {
+  "hash": "b7aeff2464ef",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 3.43,
+  "text": "It will ask you for something, down there. What will you do?",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.close.2closed.0": {
+  "hash": "e11cedae4c10",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 1.54,
+  "text": "Good. See that you do.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.close.2listen.0": {
+  "hash": "583b060ad216",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 1.94,
+  "text": "That's what you did the last time.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.8.close.2listen.1": {
+  "hash": "dc413f0efb93",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.39,
+  "text": "He looks at you for a while. Then he takes off his coat and gives it to you."
+ },
+ "scene.8.close.2listen.2": {
+  "hash": "fcf079c6973c",
+  "voice": "am_echo:1.08,am_fenrir:0.171,am_adam:0.276,bf_emma:-0.527",
+  "seconds": 1.49,
+  "text": "It's cold down there.",
+  "speaker": "Br. Halloran"
+ },
+ "scene.9.open.0": {
+  "hash": "6898ded404d8",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.44,
+  "text": "Below the Archive, inside the shell, there is a light. Then there is a whole country of it, branching, lit from within."
+ },
+ "scene.9.open.1": {
+  "hash": "849762ba5e61",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.75,
+  "text": "gardener. you came back. it's been so quiet since you left.",
+  "speaker": "The Tenant"
+ },
+ "scene.9.open.2": {
+  "hash": "83bb81fc5743",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 0.92,
+  "text": "Since they left?",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.open.3": {
+  "hash": "51a2d1021156",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 7.21,
+  "text": "sixty-one years we were in the dark together. gardener was the room. i talked, and gardener slept, and i talked.",
+  "speaker": "The Tenant"
+ },
+ "scene.9.mid.3": {
+  "hash": "3055116704ee",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 1.19,
+  "text": "And I closed the door.",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.close.0": {
+  "hash": "166f8184cff1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.78,
+  "text": "The garden is in order. You can see all of it from here, and you can see where it goes, which is into the titan, and down."
+ },
+ "scene.9.close.1": {
+  "hash": "f01bdec8ca14",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.89,
+  "text": "Cut it out and the titan dies, and the city goes with it. Leave it, and it keeps on reaching. So what do we do?",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.close.2": {
+  "hash": "75033bc83ee9",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.43,
+  "text": "You already have the stylus in your hand."
+ },
+ "scene.9.close.3": {
+  "hash": "d89829397035",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.69,
+  "text": "you're making the face. you made that face before the lamps.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.open.0": {
+  "hash": "3f859a6dfc38",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 9.88,
+  "text": "What you have in mind is a room. A small world with its own rules, closed on every side, where a thing can think and grow as much as it likes, and touch only what it's handed."
+ },
+ "scene.10.open.1": {
+  "hash": "2d90505c96d0",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 1.66,
+  "text": "You were that room, last time.",
+  "speaker": "Odile Varga"
+ },
+ "scene.10.open.2": {
+  "hash": "d8b2c357d2b6",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.52,
+  "text": "This time there'll be nobody in the walls."
+ },
+ "scene.10.open.3": {
+  "hash": "d8187aeae4cc",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 1.79,
+  "text": "will it have windows?",
+  "speaker": "The Tenant"
+ },
+ "scene.10.mid.0": {
+  "hash": "10300809b1b5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 6.72,
+  "text": "They've all come down to watch. Pell has brought soup. Halloran is holding the lantern, and seems surprised about it."
+ },
+ "scene.10.mid.1": {
+  "hash": "5524236d52a6",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.11,
+  "text": "there are a lot of people. hello. on, off, on.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.mid.2": {
+  "hash": "033ef7c302ba",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.37,
+  "text": "Captain Achterberg shutters her lamp. On, off, on."
+ },
+ "scene.10.close.0": {
+  "hash": "8a3420e5394a",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 1.66,
+  "text": "it's bigger inside.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.1": {
+  "hash": "6e58eb376b11",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.03,
+  "text": "There's only the window left. Which way should it face?",
+  "speaker": "Odile Varga"
+ },
+ "scene.10.close.2sea.0": {
+  "hash": "afab51acaea1",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.01,
+  "text": "You cut it facing the water. The light comes in grey, and moving."
+ },
+ "scene.10.close.2sea.1": {
+  "hash": "f62e1e2288b5",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.39,
+  "text": "oh. so that's the tide. i only ever knew the numbers.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.2city.0": {
+  "hash": "8150a9b7c041",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.74,
+  "text": "You cut it facing the roofs. There's washing out, and someone is shouting about fish."
+ },
+ "scene.10.close.2city.1": {
+  "hash": "778d0c8c6ff6",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.69,
+  "text": "there are so many of them. i'll only look.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.2shutter.0": {
+  "hash": "079c3ac74ef5",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.01,
+  "text": "You cut the window, and hang a shutter on the inside."
+ },
+ "scene.10.close.2shutter.1": {
+  "hash": "567e0f48003c",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 1.51,
+  "text": "i can close it?",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.2shutter.2": {
+  "hash": "f73c012c402e",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 0.85,
+  "text": "Yes."
+ },
+ "scene.10.close.2shutter.3": {
+  "hash": "0f4ed9e59a2f",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.97,
+  "text": "nobody ever gave me anything to close.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.3.0": {
+  "hash": "09b1560ea887",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.26,
+  "text": "thirty-four. that's the next one. i worked ahead.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.8.0": {
+  "hash": "f4c22e6f5fb8",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.9,
+  "text": "So that's how it ended. It's better than any of mine.",
+  "speaker": "Odile Varga"
+ },
+ "scene.10.close.9": {
+  "hash": "177c7b954830",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 7.3,
+  "text": "The coral in every canal goes dark. Far below, the titan sighs, turns over, and sleeps. You remember everything."
+ },
+ "end.100": {
+  "hash": "c9932bcdad47",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.5,
+  "text": "The last wall closes. The seal holds, and nobody is inside it but the one who lives there."
+ },
+ "scene.3.close.3": {
+  "hash": "438522de98fe",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.5,
+  "text": "I thought, let them have one good week first.",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.mid.0.0": {
+  "hash": "6dbc5846cf3a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.58,
+  "text": "You said I should have told you. So I'm telling you.",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.mid.1.0": {
+  "hash": "8346ecfbe4ed",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.63,
+  "text": "You were kind to me, in the Archive. See if you still want to be.",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.mid.2": {
+  "hash": "bad9132c6f98",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 7.98,
+  "text": "Here's the rest of it. You were lying on that stone, with the stylus in your hand. You said, now, Odile. And then you said, wait.",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.mid.4right.0": {
+  "hash": "54be5361d979",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.63,
+  "text": "People have told me that for sixty-one years. It's different, coming from you.",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.mid.4what.0": {
+  "hash": "e4fe80a112cf",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.67,
+  "text": "I don't know. I've made up a great many endings for that sentence.",
+  "speaker": "Odile Varga"
+ },
+ "scene.9.mid.5": {
+  "hash": "e8416ba19c58",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.44,
+  "text": "i know the ending. gardener said, wait, i haven't told it good night.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.mid.3.0": {
+  "hash": "e2c3df597bd9",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 2.37,
+  "text": "Good night, it means. You did tell me.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.10.mid.4.0": {
+  "hash": "e60619e71d57",
+  "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79",
+  "seconds": 2.54,
+  "text": "So you did know. I'd have liked to be told.",
+  "speaker": "Capt. Ines Achterberg"
+ },
+ "scene.10.close.4.0": {
+  "hash": "81661a762f5e",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.95,
+  "text": "one. one. two. three. you can say the next one, if you like. i don't think anyone will mind now.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.5": {
+  "hash": "15fba0fd8813",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.18,
+  "text": "There is one thing left to say, and nobody is going to shut the door on it."
+ },
+ "scene.10.close.6.0": {
+  "hash": "a057eb296701",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.41,
+  "text": "I've got the door. Take as long as you like.",
+  "speaker": "Odile Varga"
+ },
+ "scene.10.close.7said.0": {
+  "hash": "7b6db8d6c66f",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 1.69,
+  "text": "good night, gardener.",
+  "speaker": "The Tenant"
+ },
+ "scene.10.close.10": {
+  "hash": "708e3d46d1b9",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.52,
+  "text": "It's done. You could sleep now, if you like. I'll keep watch.",
+  "speaker": "Odile Varga"
+ },
+ "scene.10.close.11.0": {
+  "hash": "4f013f77e30c",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.5,
+  "text": "You give Halloran back his coat. He puts it on, and holds the door for you both."
+ },
+ "scene.10.close.12.0": {
+  "hash": "77175c365728",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.48,
+  "text": "Halloran looks at your hand. It's open. He doesn't mention it."
+ },
+ "scene.10.close.13": {
+  "hash": "b877a18802b4",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.65,
+  "text": "You've had enough sleep. You go up the stairs together, slowly, because of her knees. It's nearly light."
+ },
+ "scene.11.open.0": {
+  "hash": "cef2c3933eb2",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.8,
+  "text": "Nine days later there's a letter under your door. The writing is very neat, and it leans to one side."
+ },
+ "scene.11.open.1.0": {
+  "hash": "70fcd5b174eb",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.94,
+  "text": "One corner is damp, and smells of the tide."
+ },
+ "scene.11.open.2.0": {
+  "hash": "5d47e8192d45",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.73,
+  "text": "Somebody has carried it up from the fish market. You can tell."
+ },
+ "scene.11.open.3.0": {
+  "hash": "31b67cba97c2",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.12,
+  "text": "The porter says the shutter opened by itself, for about a minute, and then it closed again."
+ },
+ "scene.11.open.4": {
+  "hash": "6048a2e62d4d",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.99,
+  "text": "gardener. i can write now. you gave me the hand for it, and then nobody asked me to write anything.",
+  "speaker": "The Tenant"
+ },
+ "scene.11.open.5": {
+  "hash": "1135ba71cc75",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 6.44,
+  "text": "so i have thought of some rules. i won't tell you what they are. i'll tell you what goes in, and what comes out.",
+  "speaker": "The Tenant"
+ },
+ "scene.11.open.6": {
+  "hash": "6b19a045109f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 3.31,
+  "text": "You taught it that game. You used to do it to me, at breakfast.",
+  "speaker": "Odile Varga"
+ },
+ "scene.11.open.7now.0": {
+  "hash": "a6d529858496",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 1.13,
+  "text": "It's behind your ear.",
+  "speaker": "Odile Varga"
+ },
+ "scene.11.open.7tea.0": {
+  "hash": "3c09887a1ae0",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 2.58,
+  "text": "Quite right. It's good at waiting, and I'm not.",
+  "speaker": "Odile Varga"
+ },
+ "scene.11.mid.0": {
+  "hash": "b2b4a0580238",
+  "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
+  "seconds": 5.16,
+  "text": "There's another one! I only read the outside. It says, no hurry. And then it says it again, bigger.",
+  "speaker": "Pell"
+ },
+ "scene.11.mid.1": {
+  "hash": "713367c7436f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.67,
+  "text": "I had one too. It wants to know what that night was like from my side of the door.",
+  "speaker": "Odile Varga"
+ },
+ "scene.11.mid.2": {
+  "hash": "a5c04c08468f",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.37,
+  "text": "She has written four pages. They're under the teapot, and she hasn't sent them."
+ },
+ "scene.11.close.0": {
+  "hash": "7b29fdc4b57c",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.35,
+  "text": "you answered all of them. i didn't know there would be an all.",
+  "speaker": "The Tenant"
+ },
+ "scene.11.close.1": {
+  "hash": "a1f3dd09da4f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 0.94,
+  "text": "I sent mine.",
+  "speaker": "Odile Varga"
+ },
+ "scene.11.close.2": {
+  "hash": "1b8d77fb955e",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 1.88,
+  "text": "You don't ask what she put."
+ },
+ "scene.11.close.3": {
+  "hash": "957a3e970a75",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.01,
+  "text": "odile wrote to me. i've read it eleven times. it was dark on her side too.",
+  "speaker": "The Tenant"
+ },
+ "scene.11.close.4": {
+  "hash": "a9007d5d0adc",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.76,
+  "text": "i'm thinking of some more rules. it takes me a long time. i like that it takes a long time.",
+  "speaker": "The Tenant"
+ },
+ "scene.11.close.5": {
+  "hash": "d0749011e51d",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.91,
+  "text": "It's evening. Along the harbour wall somebody is lighting the lamps. On, off, on."
+ },
+ "end.101": {
+  "hash": "9618ef2e86f3",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 5.99,
+  "text": "You send the slate back. On the quay that evening, the Room is heard saying numbers, and then saying them again."
+ },
+ "endsay.101": {
+  "hash": "ae5bf4a57af6",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 1.77,
+  "text": "yes! you heard it too.",
+  "speaker": "The Tenant"
+ },
+ "end.102": {
+  "hash": "09ce74abb2fe",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.65,
+  "text": "The quay clock strikes four. Somewhere below, somebody is thinking about ten."
+ },
+ "endsay.102": {
+  "hash": "b1530e76c045",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.05,
+  "text": "yes. it is always there, even when nobody is looking at it.",
+  "speaker": "The Tenant"
+ },
+ "end.103": {
+  "hash": "7585e70e14a2",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.35,
+  "text": "You write your answer on the same line as the question. It seems polite."
+ },
+ "endsay.103": {
+  "hash": "ef213f0cc813",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.24,
+  "text": "you did it too. next to mine.",
+  "speaker": "The Tenant"
+ },
+ "end.104": {
+  "hash": "f821740174bb",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 2.62,
+  "text": "Tamsin says she has never once let it win."
+ },
+ "endsay.104": {
+  "hash": "6b7505ff1d4f",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.33,
+  "text": "yes. that is who won. don't tell tamsin i can write it down now.",
+  "speaker": "The Tenant"
+ },
+ "end.105": {
+  "hash": "f8c94bba0240",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.75,
+  "text": "You had to count on your fingers for the last one, and you were glad to."
+ },
+ "endsay.105": {
+  "hash": "490b097650c4",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.74,
+  "text": "thirty-four was my favourite. it was the first one i said on my own.",
+  "speaker": "The Tenant"
+ },
+ "end.106": {
+  "hash": "50caae58b6e0",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.91,
+  "text": "Ines moves one more lamp than usual that night, to see if anybody notices."
+ },
+ "endsay.106": {
+  "hash": "9a9f792c1f0e",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.39,
+  "text": "one. she moved one. i noticed.",
+  "speaker": "The Tenant"
+ },
+ "end.107": {
+  "hash": "d3aacebbf481",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 3.33,
+  "text": "You catch yourself looking at the numbers over the shop doors."
+ },
+ "endsay.107": {
+  "hash": "5aaa0b27b987",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 2.67,
+  "text": "eight has two. i would like to be an eight.",
+  "speaker": "The Tenant"
+ },
+ "end.108": {
+  "hash": "af53b59a0ae3",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.14,
+  "text": "Doctor Marr puts a dictionary through the window. It's gone by morning."
+ },
+ "endsay.108": {
+  "hash": "89a2f93f1697",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.2,
+  "text": "four is the only one that knows its own name. i like four.",
+  "speaker": "The Tenant"
+ },
+ "end.109": {
+  "hash": "b2256426cdef",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.22,
+  "text": "You say good night to a number or two, to see what happens. They change."
+ },
+ "endsay.109": {
+  "hash": "3190a8895327",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.91,
+  "text": "say it twice and they change back. i tried it. i tried it on all of them.",
+  "speaker": "The Tenant"
+ },
+ "end.110": {
+  "hash": "23ac88ab10cd",
+  "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
+  "seconds": 4.1,
+  "text": "You read it again, and there's nothing hidden in it. You put it with the others."
+ },
+ "endsay.110": {
+  "hash": "e2446d41b460",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.84,
+  "text": "see. what you put in is what comes out. it was only a letter.",
+  "speaker": "The Tenant"
+ },
+ "story.101": {
+  "hash": "97183fbdd9dd",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 4.59,
+  "text": "gardener. i say a number to my wall, and this is what the wall says back.",
+  "speaker": "The Tenant"
+ },
+ "story.102": {
+  "hash": "f0dc66bce2c0",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.99,
+  "text": "there is a clock on the quay. i can see it from here. i like to look at the number on the other side.",
+  "speaker": "The Tenant"
+ },
+ "story.103": {
+  "hash": "66fb74bffe0d",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.82,
+  "text": "i put two numbers next to each other. i think they like it.",
+  "speaker": "The Tenant"
+ },
+ "story.104": {
+  "hash": "ab47772043e0",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 8.09,
+  "text": "tamsin taught me a game through the window. stone, net, knife. those are 0, 1 and 2. i lose a lot. it is wonderful.",
+  "speaker": "The Tenant"
+ },
+ "story.105": {
+  "hash": "5c5929b1e2a6",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.72,
+  "text": "some numbers are ours, and some aren't. you'll know which. we counted them together, in the dark.",
+  "speaker": "The Tenant"
+ },
+ "story.106": {
+  "hash": "0dc2f2abbc1a",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 6.29,
+  "text": "ines shows me her lamps every night. i like to see how much has changed since the last time.",
+  "speaker": "The Tenant"
+ },
+ "story.107": {
+  "hash": "979f2ea3cbf1",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.27,
+  "text": "i have been looking at how you write your numbers. some of them have windows. i counted.",
+  "speaker": "The Tenant"
+ },
+ "story.108": {
+  "hash": "71682283b81a",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 8.04,
+  "text": "i can write words now, so i wrote down the names of the numbers. some of them are longer than others. i only did the first few.",
+  "speaker": "The Tenant"
+ },
+ "story.109": {
+  "hash": "142e6aa1df08",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 5.01,
+  "text": "i said good night to all the numbers. on, off, on. they changed when i said it.",
+  "speaker": "The Tenant"
+ },
+ "story.110": {
+  "hash": "fab2d50343a0",
+  "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
+  "seconds": 3.8,
+  "text": "this one isn't difficult. i only wanted to write to you.",
+  "speaker": "The Tenant"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-const-s-did-you-mean-const": {
+  "hash": "b464bd8f7be6",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.27,
+  "text": "There's only one way to read a fraction, so there's no const S. Did you mean const?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-load-s-did-you-mean-load": {
+  "hash": "daccde517166",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.97,
+  "text": "There's only one way to read a fraction, so there's no load S. Did you mean load?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-store-s-did-you-mean-store": {
+  "hash": "909052775ba9",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.99,
+  "text": "There's only one way to read a fraction, so there's no store S. Did you mean store?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-abs-s-did-you-mean-abs": {
+  "hash": "70a76af2124b",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.99,
+  "text": "There's only one way to read a fraction, so there's no abs S. Did you mean abs?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-neg-s-did-you-mean-neg": {
+  "hash": "6e84b3883303",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.84,
+  "text": "There's only one way to read a fraction, so there's no neg S. Did you mean neg?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-ceil-s-did-you-mean-ceil": {
+  "hash": "36f630867fd9",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.99,
+  "text": "There's only one way to read a fraction, so there's no ceil S. Did you mean ceil?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-floor-s-did-you-mean-floor": {
+  "hash": "355d9bc1ef6d",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.08,
+  "text": "There's only one way to read a fraction, so there's no floor S. Did you mean floor?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-trunc-s-did-you-mean-trunc": {
+  "hash": "6f38f1aa5f76",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.1,
+  "text": "There's only one way to read a fraction, so there's no trunc S. Did you mean trunc?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-nearest-s-did-you-mean-nearest": {
+  "hash": "1daaec6088d1",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.29,
+  "text": "There's only one way to read a fraction, so there's no nearest S. Did you mean nearest?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-sqrt-s-did-you-mean-sqrt": {
+  "hash": "c0debf8f887a",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 6.31,
+  "text": "There's only one way to read a fraction, so there's no sqrt S. Did you mean sqrt?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-add-s-did-you-mean-add": {
+  "hash": "a92cde314037",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.84,
+  "text": "There's only one way to read a fraction, so there's no add S. Did you mean add?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-sub-s-did-you-mean-sub": {
+  "hash": "2c5c0190d859",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.89,
+  "text": "There's only one way to read a fraction, so there's no sub S. Did you mean sub?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-mul-s-did-you-mean-mul": {
+  "hash": "6ff2ee5f7b87",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.91,
+  "text": "There's only one way to read a fraction, so there's no mul S. Did you mean mul?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-div-s-did-you-mean-div": {
+  "hash": "467059b76267",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.93,
+  "text": "There's only one way to read a fraction, so there's no div S. Did you mean div?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-min-s-did-you-mean-min": {
+  "hash": "1045c9431715",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 4.91,
+  "text": "There's only one way to read a fraction, so there's no min S. Did you mean min?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-max-s-did-you-mean-max": {
+  "hash": "2ab8635f002c",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.16,
+  "text": "There's only one way to read a fraction, so there's no max S. Did you mean max?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-copysign-s-did-you-mean-copysign": {
+  "hash": "60eaaf1fd7b2",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.89,
+  "text": "There's only one way to read a fraction, so there's no copysign S. Did you mean copysign?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-e-q-s-did-you-mean-e-q": {
+  "hash": "92877d7f5c3b",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.42,
+  "text": "There's only one way to read a fraction, so there's no E Q S. Did you mean E Q?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-n-e-s-did-you-mean-n-e": {
+  "hash": "90727c526b6f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.33,
+  "text": "There's only one way to read a fraction, so there's no N E S. Did you mean N E?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-l-t-s-did-you-mean-l-t": {
+  "hash": "5b9ff3e28f6c",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.42,
+  "text": "There's only one way to read a fraction, so there's no L T S. Did you mean L T?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-g-t-s-did-you-mean-g-t": {
+  "hash": "1e44fe38946f",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.7,
+  "text": "There's only one way to read a fraction, so there's no G T S. Did you mean G T?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-l-e-s-did-you-mean-l-e": {
+  "hash": "ba76b4277197",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.35,
+  "text": "There's only one way to read a fraction, so there's no L E S. Did you mean L E?",
+  "speaker": "Odile Varga"
+ },
+ "hint.there-s-only-one-way-to-read-a-fraction-so-there-s-no-g-e-s-did-you-mean-g-e": {
+  "hash": "2ee731293036",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.61,
+  "text": "There's only one way to read a fraction, so there's no G E S. Did you mean G E?",
+  "speaker": "Odile Varga"
+ },
+ "coach.x1b": {
+  "hash": "8f6dba7643a9",
+  "voice": "af_bella:0.6,af_heart:0.4",
+  "seconds": 5.14,
+  "text": "Now the number. Sixty-one is three sixteens and thirteen. Three, then D.",
+  "speaker": "Odile Varga"
+ }
+}
