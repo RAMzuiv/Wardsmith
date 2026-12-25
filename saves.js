@@ -256,6 +256,30 @@
       return Object.values(by).sort((a, b) => a.t0 - b.t0);
     }
     function progressOf(id) { return id === active ? prog : upgrade(ls.get(KEY + '.t.' + id) || blank()); }
+    // ---- a save carried from somewhere else (a file or pasted text) is merged in: it adds, it never takes away ----
+    const played = p => Object.keys((p && p.lv) || {}).length > 0;
+    function packAll() { return Object.values(roster.testers).map(t => ({ id: t.id, name: t.name, created: t.created, ts: t.ts, p: progressOf(t.id) })).filter(x => !roster.testers[x.id].auto || played(x.p)); }
+    function takeIn(list) {
+      let ok = true, newest = null;
+      for (const x of list) {
+        let t = roster.testers[x.id] || Object.values(roster.testers).find(t => !t.auto && t.name.toLowerCase() === x.name.toLowerCase());
+        if (!t) t = roster.testers[x.id] = { id: x.id, name: x.name, created: x.created || now(), ts: x.ts || 1 };
+        const mine = progressOf(t.id);
+        mergeProgress(mine, x.p);
+        for (const k in x.p) if (mine[k] === undefined) mine[k] = x.p[k];
+        for (const n in x.p.lv) if (!mine.lv[n].code && x.p.lv[n].code) mine.lv[n].code = x.p.lv[n].code;   // an untouched seal here never blanks a written one
+        if (t.auto) { t.name = x.name; delete t.auto; }
+        t.ts = Math.max(t.ts || 0, x.ts || 0);
+        ok = ls.set(KEY + '.t.' + t.id, mine) && ok;
+        if (remote) { remote.put('testers', t.id, t).catch(() => {}); remote.put('progress', t.id, mine).catch(() => {}); }
+        if (!newest || t.ts > newest.ts) newest = t;
+      }
+      // a fresh device still on its own untouched player carries on as whoever in the file played last
+      const a = roster.testers[active];
+      if (newest && a.auto && !played(prog)) { delete roster.testers[active]; ls.del(KEY + '.t.' + active); active = roster.active = newest.id; prog = upgrade(ls.get(KEY + '.t.' + active) || blank()); }
+      ok = saveRoster() && ok; emit('merged-active');
+      return ok;
+    }
     return {
       VERSION,
       get active() { return active; }, get progress() { return prog; },
@@ -263,12 +287,42 @@
       tester: id => roster.testers[id || active],
       progressOf, solvedCount,
       save: () => saveProgress(active, prog),
-      setActive, log, connect, allHistory, onChange: f => listeners.push(f),
+      packAll, takeIn, setActive, log, connect, allHistory, onChange: f => listeners.push(f),
       add(name) { const id = newTester(name); return id; },
       rename(id, name) { const t = roster.testers[id]; if (!t || !(name || '').trim()) return; t.name = name.trim().slice(0, 40); t.ts = now(); delete t.auto; saveRoster(); pushTester(id); emit('roster'); },
       flush() { writeChunk(true); upload(); },
       remoteName: () => remote ? remote.name : '',
     };
   }
-  window.SWSaves = { make, artifactRemote, mergeProgress, mergeLevel };
+  // ---------------- the save as a file: both ways of writing, every player ----------------
+  const WAYS = { words: 'wardsmith.v1', bytes: 'wardsmith0x.v1' };
+  function pack(cur, curKey) {   // cur: the open store (its copy in memory is the newest)
+    const out = { app: 'wardsmith', format: 1, made: new Date().toISOString(), ways: {} };
+    for (const w in WAYS) if (WAYS[w] === curKey) out.ways[w] = cur.packAll(); else if (ls.get(WAYS[w] + '.roster') || ls.get(WAYS[w])) out.ways[w] = make(WAYS[w], { history: false }).packAll();
+    try { out.surge = JSON.parse(ls.raw('wardsmith.surge')).best || 0; } catch (e) {}
+    return JSON.stringify(out);
+  }
+  function read(text) {   // the text of a save -> the same, checked and tidied; throws if it is not one
+    const d = JSON.parse(String(text).trim(), (k, v) => k === '__proto__' ? undefined : v), obj = v => v && typeof v === 'object' && !Array.isArray(v);
+    if (!obj(d) || d.app !== 'wardsmith' || !obj(d.ways)) throw new Error('not a save');
+    const ways = {}; let players = 0;
+    for (const w in WAYS) {
+      ways[w] = (Array.isArray(d.ways[w]) ? d.ways[w] : []).filter(x => obj(x) && /^[\w-]{1,40}$/.test(x.id) && obj(x.p)).map(x => {
+        const p = x.p, lv = {};
+        for (const n in (obj(p.lv) ? p.lv : {})) if (/^\d{1,3}$/.test(n) && obj(p.lv[n])) { const l = lv[n] = p.lv[n]; if (typeof l.code !== 'string') l.code = null; if (!obj(l.best) || typeof l.best.instr !== 'number' || typeof l.best.size !== 'number') l.best = null; }
+        return { id: x.id, name: String(x.name || 'Player').slice(0, 40), created: +x.created || 0, ts: +x.ts || 0, p: Object.assign(p, { lv }) };
+      });
+      players += ways[w].length;
+    }
+    if (!players) throw new Error('empty');
+    return { made: String(d.made || ''), surge: +d.surge || 0, ways };
+  }
+  function load(save, cur, curKey) {
+    let ok = true;
+    for (const w in WAYS) if (save.ways[w].length) ok = (WAYS[w] === curKey ? cur : make(WAYS[w], { history: false })).takeIn(save.ways[w]) && ok;
+    let best = 0; try { best = JSON.parse(ls.raw('wardsmith.surge')).best || 0; } catch (e) {}
+    if (save.surge > best) ls.set('wardsmith.surge', { best: save.surge });
+    return ok;
+  }
+  window.SWSaves = { make, artifactRemote, mergeProgress, mergeLevel, pack, read, load };
 })();

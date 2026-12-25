@@ -58,6 +58,7 @@ button.ghost{background:transparent}
 .plist button b{font-size:18px}
 .plist button .sub{color:var(--dim);font-size:13px;text-align:right}
 .plist button.now{border-color:#f2c46d}
+#ovSave{z-index:61}#svAsk[hidden]{display:none}#ovSave .card{max-width:440px}#svText{width:100%;box-sizing:border-box;font:13px/1.4 ui-monospace,monospace;padding:8px;border-radius:8px;border:1px solid var(--line);background:#081416;color:var(--ink);resize:vertical}
 .pnew{display:flex;gap:8px;margin-top:6px}
 .pnew input{flex:1;min-width:0;font:inherit;font-size:17px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:#081416;color:var(--ink)}
 .pmsg{color:#ffb4a8;font-size:14px;min-height:1.2em;margin:6px 0 0}
@@ -579,8 +580,9 @@ small.xw{display:block;font:italic 11.5px/1.1 var(--f-note);letter-spacing:0;col
 <div class="ov" id="ovWin" role="dialog" aria-label="The ward holds"><div class="card" id="winCard"></div></div>
 <div class="ov" id="ovRun" role="dialog" aria-labelledby="wrHead"><div class="card"><div class="wrTop"><h2 id="wrHead">The whole run</h2><button id="wrClose">Close</button></div><div class="wrBar"><button id="wrPrev" class="ic" aria-label="Previous strike">‹</button><span id="wrWhich"></span><button id="wrNext" class="ic" aria-label="Next strike">›</button></div><p class="wrKey"><span class="ws used">3</span> used up <span class="ws new">7</span> just laid <span class="ws">2</span> still there</p><div id="wrRows"></div></div></div>
 <div class="ov" id="ovName" role="dialog" aria-labelledby="nmHead"><div class="card"><h2 id="nmHead">A name</h2><p id="nmSay"></p><div id="nmHave" class="chips"></div><div class="pnew"><input id="nmIn" aria-label="The name to carve" maxlength="60" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><button id="nmOk" class="pri">Carve it</button></div><p id="nmMsg" role="alert"></p><div class="row"><button id="nmBack">Leave it as it is</button></div></div></div>
-<div class="ov" id="ovWho" role="dialog" aria-label="Who is playing"><div class="card"><h2>Who’s playing?</h2><div class="plist" id="pList"></div><p class="sig">New player</p><div class="pnew"><input id="pName" aria-label="Name of the new player" maxlength="40" autocomplete="off" autocapitalize="words" placeholder="Their name"><button class="pri" id="pAdd">Start</button></div><p class="pmsg" id="pMsg"></p><div class="row" style="margin-top:10px"><button id="pBack">Back</button></div></div></div>
-<div class="ov" id="ovMenu" role="dialog" aria-label="Menu"><div class="card"><h2>Ostmere</h2><div class="mrow"><button id="bWho">Player</button><button id="bCodex2">Codex</button><button id="bPrac2" hidden>Practice slate</button><button id="bPro">Hear the prologue</button><button id="bCred">Credits</button></div><div class="mrow"><button id="bWay"></button></div><div class="vols"><label>Voices<input type="range" id="vVoice" min="0" max="100"></label><label>Sounds<input type="range" id="vFx" min="0" max="100"></label><label id="lMusic">Music<input type="range" id="vMusic" min="0" max="100"></label></div><div class="mrow"><button id="bMute2" class="ghost">Sound</button><button class="pri" id="menuClose">Close</button></div></div></div>
+<div class="ov" id="ovWho" role="dialog" aria-label="Who is playing"><div class="card"><h2>Who’s playing?</h2><div class="plist" id="pList"></div><p class="sig">New player</p><div class="pnew"><input id="pName" aria-label="Name of the new player" maxlength="40" autocomplete="off" autocapitalize="words" placeholder="Their name"><button class="pri" id="pAdd">Start</button></div><p class="pmsg" id="pMsg"></p><div class="row" style="margin-top:10px"><button id="pBack">Back</button><button id="pLoad" class="ghost">Load a save</button></div></div></div>
+<div class="ov" id="ovSave" role="dialog" aria-labelledby="svHead"><div class="card"><h2 id="svHead">Your save</h2><p>Keep a copy of your progress somewhere safe, or carry it to another browser or device.</p><p class="sig">Keep a copy</p><div class="mrow"><button id="svFile" class="pri">Save to file</button><button id="svCopy">Copy as text</button></div><p class="sig">Bring one in</p><div class="mrow"><button id="svPick">Load a file</button><input type="file" id="svIn" hidden></div><textarea id="svText" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Save text" placeholder="…or paste save text here"></textarea><div class="mrow"><button id="svPaste">Load this text</button></div><p class="pmsg" id="svMsg" role="status"></p><div class="mrow" id="svAsk" hidden><button id="svYes" class="pri">Add it to this device</button><button id="svNo">Don’t</button></div><div class="row"><button id="svBack">Back</button></div></div></div>
+<div class="ov" id="ovMenu" role="dialog" aria-label="Menu"><div class="card"><h2>Ostmere</h2><div class="mrow"><button id="bWho">Player</button><button id="bSave">Save / load</button><button id="bCodex2">Codex</button><button id="bPrac2" hidden>Practice slate</button><button id="bPro">Hear the prologue</button><button id="bCred">Credits</button></div><div class="mrow"><button id="bWay"></button></div><div class="vols"><label>Voices<input type="range" id="vVoice" min="0" max="100"></label><label>Sounds<input type="range" id="vFx" min="0" max="100"></label><label id="lMusic">Music<input type="range" id="vMusic" min="0" max="100"></label></div><div class="mrow"><button id="bMute2" class="ghost">Sound</button><button class="pri" id="menuClose">Close</button></div></div></div>
 <div class="ov" id="ovPrac" role="dialog" aria-labelledby="prHead"></div>
 <div class="ov" id="ovHelp" role="dialog" aria-labelledby="helpWho"><div class="card"><h2 id="helpWho">Notes</h2><div id="helpNotes"></div><button id="helpMore">Give me a nudge</button><div class="row"><button class="pri" id="helpClose">Back to the seal</button><button id="bCodex3">Codex</button></div></div></div>
 <div class="ov" id="ovZine" role="dialog" aria-label="Slackwater, the wardsmiths' penny sheet"><div class="zwrap"><div class="zbar"><button id="zClose" class="pri" aria-label="Close the zine">Close</button><button id="zPrev" aria-label="Previous page">‹</button><div class="zpg" id="zPg"></div><button id="zNext" aria-label="Next page">›</button><button id="zPrint" title="Print the zine (A5 pages, fold and staple)">Print</button><button id="zSave" title="Save a printable copy as a file">Save</button></div><div id="zBody"></div></div></div><div id="zinePrint" aria-hidden="true"></div>
@@ -1275,7 +1277,7 @@ function changed(typing) {
     $('stage').classList.add('stale'); clearTimeout(prevT);
     prevT = setTimeout(() => { $('stage').classList.remove('stale'); coach(); livePreview(); }, 260);
   } else { clearTimeout(prevT); $('stage').classList.remove('stale'); coach(); livePreview(); }
-  lv(cur.n).code = ta.value; clearTimeout(saveT); saveT = setTimeout(() => push(cur.n), 600);
+  lv(cur.n).code = ta.value; clearTimeout(saveT); saveT = setTimeout(() => { saveT = 0; push(cur.n); }, 600);
 }
 
 // ---------------- views ----------------
@@ -1950,7 +1952,7 @@ setMute();
 const kept = (box, draw) => { const all = () => [...box.querySelectorAll('button,[tabindex="0"]')], i = all().indexOf(document.activeElement); draw(); if (i >= 0 && all()[i]) all()[i].focus({ preventScroll: true }); };   // drawn again without losing the place
 const settle = f => { if (!coarse) setTimeout(() => { const a = document.activeElement, e = f(); if (e && (a === document.body || !a.checkVisibility())) e.focus({ preventScroll: true }); }, 60); };
 const LAYERS = '.ov,#cold,#scenePlay,#credits,#surge', layerOn = [], isOn = el => el.id === 'surge' ? el.isConnected : el.classList.contains('on');
-const escOf = { ovHelp: 'helpClose', ovMenu: 'menuClose', ovWho: 'pBack', ovName: 'nmBack', ovRun: 'wrClose', ovPrac: 'prClose', ovWin: 'wStay', credits: 'crOk' };
+const escOf = { ovHelp: 'helpClose', ovMenu: 'menuClose', ovWho: 'pBack', ovName: 'nmBack', ovSave: 'svBack', ovRun: 'wrClose', ovPrac: 'prClose', ovWin: 'wStay', credits: 'crOk' };
 function setLayers() {
   const now = [...document.querySelectorAll(LAYERS)].filter(isOn); let back = null;
   for (let i = layerOn.length; i--;) if (!now.includes(layerOn[i].el)) back = layerOn.splice(i, 1)[0].from;
@@ -1986,7 +1988,7 @@ function coldOpen(then, titleOnly) {
 // the menu: who is playing, the codex, the prologue again, the credits, and how loud things are
 const closeMenu = () => $('ovMenu').classList.remove('on');
 $('bMenu').onclick = () => { for (const [id, k] of [['vVoice', 'voice'], ['vFx', 'fx'], ['vMusic', 'music']]) $(id).value = Math.round(VOL[k] * 100); $('lMusic').hidden = !(window.MUSIC || []).length; $('ovMenu').classList.add('on'); };
-$('menuClose').onclick = closeMenu; $('bWay').textContent = HEX ? 'Write in words' : 'Write in bytes'; $('bWay').onclick = otherWay; $('ovMenu').addEventListener('click', e => { if (e.target === $('ovMenu') || /^(bWho|bCodex2|bPro|bCred)$/.test(e.target.id)) closeMenu(); });
+$('menuClose').onclick = closeMenu; $('bWay').textContent = HEX ? 'Write in words' : 'Write in bytes'; $('bWay').onclick = otherWay; $('ovMenu').addEventListener('click', e => { if (e.target === $('ovMenu') || /^(bSave|bWho|bCodex2|bPro|bCred)$/.test(e.target.id)) closeMenu(); });
 [['vVoice', 'voice'], ['vFx', 'fx'], ['vMusic', 'music']].forEach(([id, k]) => { $(id).oninput = () => { VOL[k] = $(id).value / 100; try { localStorage.setItem('wardsmith.vol', JSON.stringify(VOL)); } catch (e) {} if (vGain) vGain.gain.value = VOL.voice; if (master) master.gain.value = VOL.fx * .6; if (musicEl) musicEl.volume = VOL.music; };
   $(id).onchange = () => { audio(); if (k === 'fx') sfx.tap(); if (k === 'voice') { hush(); speak('cold.5', true); } }; });
 $('bCred').onclick = () => credits().then(() => renderMap());
@@ -2021,6 +2023,52 @@ $('pAdd').onclick = () => {
   const same = SV.testers().find(t => !t.auto && t.name.toLowerCase() === name.toLowerCase());
   if (same) { $('pMsg').textContent = `${same.name} is already here. Tap ${same.name} above to carry on, or use another name.`; return; }
   choosePlayer(SV.add(name));
+};
+// ---------------- the save, as a file or as text ----------------
+let svHeld = null;
+const svSay = t => { $('svMsg').textContent = t; };
+const svDrop = () => { svHeld = null; $('svAsk').hidden = true; };
+function openSave() { svDrop(); svSay(''); $('svText').value = ''; $('ovSave').classList.add('on'); }
+const svFlush = () => { if (saveT) { clearTimeout(saveT); saveT = 0; if (cur) push(cur.n); } };   // writing not yet saved
+const svPack = () => { svFlush(); return SWSaves.pack(SV, KEY); };
+const svCount = list => { const n = list.reduce((a, x) => a + SV.solvedCount(x.p), 0); return `${n} ${n === 1 ? 'seal' : 'seals'} held by ${list.map(x => x.name).join(', ')}`; };
+async function svToFile() {
+  const text = svPack(), name = 'wardsmith-save-' + new Date().toLocaleDateString('en-CA') + '.json';
+  if (window.claude && claude.use) {   // inside the artifact viewer, saving goes through the platform's own prompt
+    let dl = null; try { dl = await claude.use('downloads'); } catch (e) {}
+    if (dl) { try { await dl.save({ filename: name, data: text }); svSay('Saved.'); } catch (e) { if (!e || e.code !== 'declined') svSay('Could not save a file here. Use “Copy as text”.'); } return; }
+  }
+  if (coarse && navigator.canShare) {   // a phone: the share sheet offers Files and the cloud drives
+    const f = new File([text], name, { type: 'text/plain' });
+    if (navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f] }); svSay('Done.'); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' })); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  svSay('Saved as ' + name + '.');
+}
+async function svToClip() {
+  svDrop(); const text = svPack();
+  try { await navigator.clipboard.writeText(text); svSay('Copied. Paste it into a note or a message to yourself.'); }
+  catch (e) { const t = $('svText'); t.value = text; t.focus(); t.select(); svSay('Select all of the text in the box and copy it.'); }
+}
+function svOffer(text) {   // show what is in it, and ask before anything changes
+  svDrop(); let d;
+  try { d = SWSaves.read(text); } catch (e) { svSay(e.message === 'empty' ? 'That save has no progress in it.' : 'That is not a Wardsmith save, or part of it is missing.'); return; }
+  svHeld = d; $('svAsk').hidden = false; setTimeout(() => $('svAsk').scrollIntoView({ block: 'nearest' }), 0);
+  const made = new Date(d.made), parts = [['words', 'In words'], ['bytes', 'In bytes']].filter(([w]) => d.ways[w].length).map(([w, l]) => l + ': ' + svCount(d.ways[w]) + '.');
+  svSay((isNaN(made) ? 'A save.' : 'A save from ' + when(made) + '.') + ' ' + parts.join(' ') + ' Seals you hold here stay held; where both have writing for a seal, the newer is kept.');
+}
+$('bSave').onclick = openSave; $('pLoad').onclick = openSave; $('svBack').onclick = () => { svDrop(); $('ovSave').classList.remove('on'); };
+$('svFile').onclick = svToFile; $('svCopy').onclick = svToClip;
+$('svPick').onclick = () => $('svIn').click();
+$('svIn').onchange = async () => { const f = $('svIn').files[0]; if (!f) return; if (f.size > 5e6) svSay('That file is too big to be a save.'); else svOffer(await f.text()); $('svIn').value = ''; };
+$('svPaste').onclick = () => svOffer($('svText').value);
+$('svNo').onclick = () => { svDrop(); svSay('Nothing was changed.'); };
+$('svYes').onclick = () => {
+  const d = svHeld; if (!d) return; svDrop(); svFlush();
+  const ok = SWSaves.load(d, SV, KEY);
+  if (!ok) { svSay('This browser would not store it all (it may be full, or private browsing).'); return; }
+  S = SV.progress; S.lv = S.lv || {}; S.seen = S.seen || {}; cur = null; selD = null; showWho(); $('ovWho').classList.remove('on'); if (coldStop) coldStop(); $('coldWho').classList.remove('on'); $('cold').classList.remove('on');
+  goLevel(firstOpenOf()); svSay('Loaded.');
 };
 $('pName').onkeydown = e => { if (e.key === 'Enter') $('pAdd').onclick(); };
 showWho();
