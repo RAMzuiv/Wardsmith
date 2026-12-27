@@ -236,9 +236,9 @@
   "speaker": "Capt. Ines Achterberg"
  },
  "story.34": {
-  "hash": "f1c5e302ac84",
+  "hash": "p1c76d1e6dd0",
   "voice": "bf_alice:1.071,bf_emma:0.719,am_eric:-0.79+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
-  "seconds": 4.88,
+  "seconds": 4.91,
   "text": "How many are burning? Before you start counting, Odile coughs meaningfully."
  },
  "story.35": {
@@ -278,9 +278,9 @@
   "text": "The harbour-side spire mirrors the sea-side one. Bit 0 becomes bit 7. Every night. Across the water, a drowned spire goes dark."
  },
  "story.41": {
-  "hash": "862f8fd722f6",
+  "hash": "p501bbbc5303",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
-  "seconds": 5.02,
+  "seconds": 5.23,
   "text": "The Wire's singing, but nobody's singing into it! First, make the relay pass the song through."
  },
  "story.42": {
@@ -332,21 +332,21 @@
   "text": "The Shoalmouth relay-bell has its threads crossed. Not all of them, which is worse."
  },
  "story.50": {
-  "hash": "f31e4f1a6c05",
+  "hash": "pbe9e7534d81",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
-  "seconds": 4.87,
+  "seconds": 5.09,
   "text": "The tide-readers want the changes, not the readings. Then the Wire sings your name."
  },
  "story.51": {
-  "hash": "ee6281740ad9",
+  "hash": "p6e10668ddcb",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
-  "seconds": 7.12,
+  "seconds": 7.22,
   "text": "Your mind is on these shelves. You put it here. The first shelf is a row of 32-bit tallies."
  },
  "story.52": {
-  "hash": "d6d0b4d3e80c",
+  "hash": "pf41e0802e49",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 2.39,
+  "seconds": 2.51,
   "text": "You read, and I will catalogue.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -375,9 +375,9 @@
   "text": "The Bloom wrote this shelf backwards. Turn it round, in place."
  },
  "story.57": {
-  "hash": "dff4c009a5c8",
+  "hash": "p7deadda27f7",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 5.14,
+  "seconds": 5.54,
   "text": "Words, at last: one byte per letter. I want to know how many of the letters are vowels.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -388,9 +388,9 @@
   "text": "Some Pages don't say how long their words are. They just stop with a zero."
  },
  "story.59": {
-  "hash": "cf17336d06c4",
+  "hash": "pded3441d515",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.35,
+  "seconds": 2.83,
   "text": "My moon-glass lantern can only read capitals.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -449,15 +449,15 @@
   "text": "The engravers need whole numbers. Ties go to the even neighbour, as the Empire did it."
  },
  "story.69": {
-  "hash": "cff2853b61d1",
+  "hash": "p7f375a64d55",
   "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 7.06,
+  "seconds": 10.2,
   "text": "The Tenant, through your whispers: inside every fraction there is a whole number hiding. let me show you."
  },
  "story.70": {
-  "hash": "20ee17a48a88",
+  "hash": "pe90fbb180f0",
   "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 10.23,
+  "seconds": 14.26,
   "text": "The Bloom's growth ledger. The rate is yours: you set it, a lifetime ago, as a gardener. you planted me, the Tenant says. you were proud."
  },
  "story.71": {
@@ -526,9 +526,9 @@
   "text": "The final test. A pilgrim climbs a stair, one, two or three steps at a time. How many ways are there to the top? The hall goes quiet."
  },
  "story.81": {
-  "hash": "96e01e0c4351",
+  "hash": "p15b42faaa17",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.45,
+  "seconds": 4.32,
   "text": "you'll need room. wipe a patch of me.",
   "speaker": "The Tenant"
  },
@@ -545,9 +545,9 @@
   "text": "Now that it's sorted, the Bloom wants to know where things are, and fast."
  },
  "story.84": {
-  "hash": "167314009906",
+  "hash": "p9e5832bdd61",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 6.08,
+  "seconds": 9.96,
   "text": "everything has a true name. a number made of all its bytes. the open hands called it a hash.",
   "speaker": "The Tenant"
  },
@@ -570,15 +570,15 @@
   "text": "How many different kinds of bud are there on this branch?"
  },
  "story.88": {
-  "hash": "d76713f5eba0",
+  "hash": "p6e99dca1290",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566+am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 7.79,
+  "seconds": 11.9,
   "text": "this is how i think. A branch of numbers and operations lights up in front of you. push and pop. just like you."
  },
  "story.89": {
-  "hash": "ce8b7547054a",
+  "hash": "pe05688b9fe8",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
-  "seconds": 5.99,
+  "seconds": 8.76,
   "text": "i need more room. i always need more room. Grow the Page and watch what that costs."
  },
  "story.90": {
@@ -630,9 +630,9 @@
   "text": "The Room's arches must close: every opening matched, in order."
  },
  "story.98": {
-  "hash": "213c35bed7c8",
+  "hash": "p1f7b98dca7d",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74+am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
-  "seconds": 9.91,
+  "seconds": 11.11,
   "text": "will it have windows? it asked. Give it a window: a pane of text that turns everything it sees half-way round the alphabet, so it can look out but never be read."
  },
  "story.99": {
@@ -1182,9 +1182,9 @@
   "speaker": "Capt. Ines Achterberg"
  },
  "end.34": {
-  "hash": "c1c3bbbcf765",
+  "hash": "p391025a8512",
   "voice": "am_liam:1.17,am_michael:0.396,bf_isabella:-0.566",
-  "seconds": 5.23,
+  "seconds": 5.25,
   "text": "The spire's burning lamps are tallied, and Odile's cough turns into a satisfied grunt."
  },
  "endsay.34": {
@@ -1279,9 +1279,9 @@
   "text": "The relay passes the song through, and the Wire hums from tower to tower."
  },
  "endsay.41": {
-  "hash": "05d3eea88f2b",
+  "hash": "pf02eff52c2e",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 1.96,
+  "seconds": 2.23,
   "text": "It's singing back! It's actually singing back!",
   "speaker": "Pell"
  },
@@ -1292,9 +1292,9 @@
   "text": "The Wire crosses the coral marsh at full voice for the first time in years."
  },
  "endsay.42": {
-  "hash": "c1a5be319974",
+  "hash": "pb8187261fd4",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 2.43,
+  "seconds": 2.88,
   "text": "Twice as loud! The marsh can't swallow it now!",
   "speaker": "Pell"
  },
@@ -1305,9 +1305,9 @@
   "text": "The coral's ghost-numbers drop out of the Wire, and only honest numbers sing."
  },
  "endsay.43": {
-  "hash": "b9a9029e0a1c",
+  "hash": "p7dad6022200",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 1.66,
+  "seconds": 2.33,
   "text": "No more ghosts! I hated the ghosts!",
   "speaker": "Pell"
  },
@@ -1318,9 +1318,9 @@
   "text": "The harbour-reeve chalks up a new total as each refugee boat ties up."
  },
  "endsay.44": {
-  "hash": "a5ad6b4c7941",
+  "hash": "p5c3127a2d9e",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 2.88,
+  "seconds": 3.55,
   "text": "Every boat counted. Nobody gets lost in the sum.",
   "speaker": "Pell"
  },
@@ -1331,9 +1331,9 @@
   "text": "The Wire stops stuttering, and the gulls get bored and fly off."
  },
  "endsay.45": {
-  "hash": "a7586837f8c7",
+  "hash": "p3bc3d5285db",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 1.77,
+  "seconds": 2.3,
   "text": "Shoo, gulls! Go stutter somewhere else!",
   "speaker": "Pell"
  },
@@ -1344,9 +1344,9 @@
   "text": "Cargo in, cargo out: the ships' reports line up in tidy pairs."
  },
  "endsay.46": {
-  "hash": "4c657b84cc25",
+  "hash": "p5d7e7a4a23b",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 2.88,
+  "seconds": 3.74,
   "text": "Pairs! Neat little pairs! The harbourmaster's going to cry.",
   "speaker": "Pell"
  },
@@ -1357,9 +1357,9 @@
   "text": "The fishmarket chalks up the morning's biggest catch, and a cheer goes round the stalls."
  },
  "endsay.47": {
-  "hash": "e5346bdb0067",
+  "hash": "p5df8e92900e",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 1.94,
+  "seconds": 2.54,
   "text": "That fish is bigger than me. I checked.",
   "speaker": "Pell"
  },
@@ -1370,9 +1370,9 @@
   "text": "The ringers count down in perfect order, and every toll lands on time."
  },
  "endsay.48": {
-  "hash": "d7ecea4d8cb8",
+  "hash": "p9580b27c618",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 1.83,
+  "seconds": 2.4,
   "text": "Three, two, one, bong! Do it again!",
   "speaker": "Pell"
  },
@@ -1383,9 +1383,9 @@
   "text": "The Shoalmouth relay-bell untangles, and its song comes out the right way round."
  },
  "endsay.49": {
-  "hash": "a391f4ddc4aa",
+  "hash": "p52e0a481dd4",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 3.11,
+  "seconds": 3.22,
   "text": "Crossed threads, uncrossed! I'm a genius by association!",
   "speaker": "Pell"
  },
@@ -1396,9 +1396,9 @@
   "text": "The tide-readers get their changes, and the Wire carries your name across the city."
  },
  "endsay.50": {
-  "hash": "a9987fd91631",
+  "hash": "p84bb3690bfa",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 2.28,
+  "seconds": 3.17,
   "text": "It's singing your name! Everyone can hear it! Everyone!",
   "speaker": "Pell"
  },
@@ -1409,9 +1409,9 @@
   "text": "The first shelf of tallies shakes off its coral, and a cold blue glow runs along the spines."
  },
  "endsay.51": {
-  "hash": "ddfb43be724f",
+  "hash": "p8eacc357270",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.24,
+  "seconds": 3.31,
   "text": "Hello again. This shelf has been waiting for you.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1422,9 +1422,9 @@
   "text": "Marr's catalogue grows a new page in her neat, impatient hand."
  },
  "endsay.52": {
-  "hash": "d81cc5cb79cc",
+  "hash": "pe6dcadf3432",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.56,
+  "seconds": 4.26,
   "text": "Catalogued. Your name goes first. It always did.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1435,9 +1435,9 @@
   "text": "The shelf of years adds up, and the Archive remembers a stretch of time it had lost."
  },
  "endsay.53": {
-  "hash": "bac58cf0f968",
+  "hash": "pec055b094df",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.18,
+  "seconds": 3.74,
   "text": "That many years. And you were here for all of them.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1448,9 +1448,9 @@
   "text": "The coveted volume is pulled to safety just before a coral tendril closes on its shelf."
  },
  "endsay.54": {
-  "hash": "151cbc9a54c7",
+  "hash": "p517525fa5a0",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 2.45,
+  "seconds": 2.67,
   "text": "Got it first. The Bloom can sulk.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1461,9 +1461,9 @@
   "text": "The table stands carved in the Page, clean as the first time."
  },
  "endsay.55": {
-  "hash": "4c45ed03b883",
+  "hash": "p582187d44e6",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 2.94,
+  "seconds": 3.2,
   "text": "Your carving. Steadier than I remember it.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1474,9 +1474,9 @@
   "text": "The backwards shelf turns itself around without a single Page leaving its place."
  },
  "endsay.56": {
-  "hash": "78c9ff0cfb96",
+  "hash": "pc483d791540",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.37,
+  "seconds": 4.61,
   "text": "In place. Not one Page dropped. I'm almost impressed.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1487,9 +1487,9 @@
   "text": "The fragment's words come into focus, one letter at a time."
  },
  "endsay.57": {
-  "hash": "8a81430ad8cc",
+  "hash": "pf58d101c24f",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.58,
+  "seconds": 4.02,
   "text": "So many of them. The old Empire did love its vowels.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1500,9 +1500,9 @@
   "text": "A silent word ends exactly where its zero says, and the next Page opens clean."
  },
  "endsay.58": {
-  "hash": "bc08efb2be01",
+  "hash": "p6c11d00c362",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.09,
+  "seconds": 3.29,
   "text": "It knew where to stop. More than most scholars.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1526,9 +1526,9 @@
   "text": "Your own Page is copied whole, and the coral loses its last hold on the lowest shelf."
  },
  "endsay.60": {
-  "hash": "75817d57d1df",
+  "hash": "pa556f779a08",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.26,
+  "seconds": 3.57,
   "text": "That's your hand. I think you had better sit down.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1552,9 +1552,9 @@
   "text": "The scale-order engine rings out an answer too vast to say aloud."
  },
  "endsay.62": {
-  "hash": "9d442f2505d6",
+  "hash": "p7d75c78cf91",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.22,
+  "seconds": 3.71,
   "text": "Don't try to read it out. I did once, and I missed supper.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1565,9 +1565,9 @@
   "text": "The twin counters pour into one wide sum, and nothing spills."
  },
  "endsay.63": {
-  "hash": "ecb5dd86fdf6",
+  "hash": "pb015086f432",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.75,
+  "seconds": 3.99,
   "text": "Neither could hold it alone. That's most of history, really.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1578,9 +1578,9 @@
   "text": "The ledger opens with its halves the right way round, readable at last."
  },
  "endsay.64": {
-  "hash": "db24cc4c408d",
+  "hash": "p1f59a73222a",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.71,
+  "seconds": 4.03,
   "text": "Somebody sewed that at three in the morning. I know the feeling.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1591,9 +1591,9 @@
   "text": "The star-chart sets the star at the average of the whole night's sightings."
  },
  "endsay.65": {
-  "hash": "b2ed245d06bd",
+  "hash": "p70a31f21bef",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.18,
+  "seconds": 3.17,
   "text": "Everyone a little wrong, and the lot of them nearly right.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1604,9 +1604,9 @@
   "text": "The rangefinder draws a line from the titan's left eye to the lighthouse."
  },
  "endsay.66": {
-  "hash": "17042c68f094",
+  "hash": "p79e924c4e81",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.48,
+  "seconds": 3.6,
   "text": "Now we know how close it is. I'd rather not.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1617,9 +1617,9 @@
   "text": "The holdouts' thermometers and the moon-glass lanterns finally agree, and not one of them cracks."
  },
  "endsay.67": {
-  "hash": "1631241ed84f",
+  "hash": "pd4e5b771cfe",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 4.35,
+  "seconds": 4.95,
   "text": "Empire degrees, holdout degrees. Same fire, different arithmetic.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1630,9 +1630,9 @@
   "text": "The engravers cut every star at its nearest whole number, as the Empire did."
  },
  "endsay.68": {
-  "hash": "fd20b3a5247d",
+  "hash": "p6c3264df700",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.18,
+  "seconds": 3.57,
   "text": "Ties to even. The Empire was fussy, and right.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1643,9 +1643,9 @@
   "text": "A fraction opens like a shell, and a whole number sits inside it, waiting."
  },
  "endsay.69": {
-  "hash": "5f3fc4a9ca5f",
+  "hash": "p2aa50bb08c2",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.39,
+  "seconds": 3.52,
   "text": "It's whispering through you again. Keep your hands busy.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1656,9 +1656,9 @@
   "text": "The growth ledger closes, and the Bloom's rate is written down where everyone can see it."
  },
  "endsay.70": {
-  "hash": "bd5a0a1687cf",
+  "hash": "p459aedd514d",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.35,
+  "seconds": 3.5,
   "text": "You set that rate. Now you know what it grew into.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -1799,9 +1799,9 @@
   "text": "A patch of the garden wipes itself bare, and the coral leans back to give you room."
  },
  "endsay.81": {
-  "hash": "132ea633ff69",
+  "hash": "pdcee8e9f46e",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.79,
+  "seconds": 5.86,
   "text": "there. room for you. room for both of us.",
   "speaker": "The Tenant"
  },
@@ -1812,9 +1812,9 @@
   "text": "The lowest branch settles into order, smallest bud to largest, and hums."
  },
  "endsay.82": {
-  "hash": "971f2f2a7681",
+  "hash": "p4f3be97e9c9",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.33,
+  "seconds": 3.77,
   "text": "oh. that feels like breathing out.",
   "speaker": "The Tenant"
  },
@@ -1825,9 +1825,9 @@
   "text": "The Bloom finds a bud in a handful of glances instead of a hundred."
  },
  "endsay.83": {
-  "hash": "002c1c859dc4",
+  "hash": "pe2cda4713d6",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.73,
+  "seconds": 4.73,
   "text": "halfway, halfway, halfway. there you are.",
   "speaker": "The Tenant"
  },
@@ -1838,9 +1838,9 @@
   "text": "Every bud on the branch whispers its true name, and no two are the same."
  },
  "endsay.84": {
-  "hash": "8af1cebe5900",
+  "hash": "p2235f8c6d8e",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.71,
+  "seconds": 4.99,
   "text": "now you know my names. do you know yours?",
   "speaker": "The Tenant"
  },
@@ -1851,9 +1851,9 @@
   "text": "Every kind of bud is counted, and the branch stands a little straighter."
  },
  "endsay.85": {
-  "hash": "5eeeda1739cb",
+  "hash": "pcdd2bf29f57",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.94,
+  "seconds": 4.92,
   "text": "so many of me. and you counted every one.",
   "speaker": "The Tenant"
  },
@@ -1864,9 +1864,9 @@
   "text": "You follow the chain from bud to bud through the Page, all the way to its end."
  },
  "endsay.86": {
-  "hash": "6ae753ba87e0",
+  "hash": "pbb7af8376c2",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.58,
+  "seconds": 4.8,
   "text": "follow me. you always find the end.",
   "speaker": "The Tenant"
  },
@@ -1877,9 +1877,9 @@
   "text": "The branch shows how many different buds it holds, and it's fewer than it feared."
  },
  "endsay.87": {
-  "hash": "0b4a6390247c",
+  "hash": "p9289b3fcdb6",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.86,
+  "seconds": 5.33,
   "text": "fewer kinds than i thought. is that lonely?",
   "speaker": "The Tenant"
  },
@@ -1890,9 +1890,9 @@
   "text": "The Tenant's branch pushes and pops until a single number is left on top."
  },
  "endsay.88": {
-  "hash": "aaf6af7f34d7",
+  "hash": "pb3fcd028611",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.09,
+  "seconds": 5.64,
   "text": "push and pop. we think the same way, you and i.",
   "speaker": "The Tenant"
  },
@@ -1903,9 +1903,9 @@
   "text": "The Page grows, and you feel exactly what the growing costs."
  },
  "endsay.89": {
-  "hash": "f88a874d95ad",
+  "hash": "p4dadd09e64e",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.09,
+  "seconds": 5.45,
   "text": "it always costs something. you feel it too now.",
   "speaker": "The Tenant"
  },
@@ -1916,9 +1916,9 @@
   "text": "Light runs the whole branch in one pass, and the Tenant falls quiet."
  },
  "endsay.90": {
-  "hash": "b545c3667e52",
+  "hash": "p3fb8936c758",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.13,
+  "seconds": 4.13,
   "text": "oh. so that's what i look like.",
   "speaker": "The Tenant"
  },
@@ -2763,9 +2763,9 @@
   "speaker": "Odile Varga"
  },
  "scene.5.open.0": {
-  "hash": "31d140ae6443",
+  "hash": "p7031d412d9e",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 2.6,
+  "seconds": 2.52,
   "text": "The Wire's singing! And nobody's singing into it!",
   "speaker": "Pell"
  },
@@ -2777,9 +2777,9 @@
   "speaker": "Odile Varga"
  },
  "scene.5.open.2": {
-  "hash": "3add36122d95",
+  "hash": "pdd712e0abb6",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 1.13,
+  "seconds": 1.34,
   "text": "So then it's got hands?",
   "speaker": "Pell"
  },
@@ -2791,16 +2791,16 @@
   "speaker": "Odile Varga"
  },
  "scene.5.mid.0": {
-  "hash": "ee7dbcefc0d2",
+  "hash": "p5a7b8d2f23a",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 3.48,
+  "seconds": 4.49,
   "text": "Somebody asked for you, on the Wire. It said, is the gardener there?",
   "speaker": "Pell"
  },
  "scene.5.mid.1": {
-  "hash": "2a56c7627fd3",
+  "hash": "p5a6004ad82d",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 2.71,
+  "seconds": 3.26,
   "text": "We haven't got a gardener, have we? I said I'd ask.",
   "speaker": "Pell"
  },
@@ -2824,9 +2824,9 @@
   "text": "The Wire runs clean from tower to tower. Pell puts an ear to it, grinning, and then stops grinning."
  },
  "scene.5.close.1": {
-  "hash": "60103a85ff05",
+  "hash": "p493c7ef9e83",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 4.59,
+  "seconds": 5.59,
   "text": "That isn't the tide. It's only saying one thing. Come down, come down, come down.",
   "speaker": "Pell"
  },
@@ -2844,23 +2844,23 @@
   "text": "The stair goes down into the sea and stays dry. At the bottom there are shelves, as far as the lantern reaches."
  },
  "scene.6.open.1": {
-  "hash": "d9d8caf336b3",
+  "hash": "p64c0d5897cb",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 7.83,
+  "seconds": 8.75,
   "text": "Mind the third step. Ysolde Marr, I keep the Archive. You're shelved in here, you know. Your own hand, every Page. Some of it is quite rude.",
   "speaker": "Dr. Ysolde Marr"
  },
  "scene.6.open.2": {
-  "hash": "c501f87c2300",
+  "hash": "p66f5478b96e",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 6.14,
+  "seconds": 6.64,
   "text": "Read one back and that piece of you comes home. I ought to warn you that something else has been reading too.",
   "speaker": "Dr. Ysolde Marr"
  },
  "scene.6.mid.0": {
-  "hash": "1120f7286bad",
+  "hash": "p6632cb2fad0",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.5,
+  "seconds": 3.71,
   "text": "This one's from before the Oath. It's a planting diary.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -2871,16 +2871,16 @@
   "text": "First shoot today. Pale, about the size of a fingernail. It leaned toward my voice."
  },
  "scene.6.mid.2": {
-  "hash": "5b3c537e13f5",
+  "hash": "p16f02dd4793",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 1.83,
+  "seconds": 1.85,
   "text": "That's your handwriting.",
   "speaker": "Dr. Ysolde Marr"
  },
  "scene.6.close.0": {
-  "hash": "c289c4227306",
+  "hash": "pda9fed41830",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 4.78,
+  "seconds": 5.53,
   "text": "You planted it. I've had that page for thirty years, and I never knew who to tell.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -2919,58 +2919,58 @@
   "speaker": "Odile Varga"
  },
  "scene.7.open.0": {
-  "hash": "7aa44b385cc1",
+  "hash": "p337ed13a6ba",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 7.1,
+  "seconds": 7.24,
   "text": "Star charts, and the heartbeat ledgers. Someone has counted every beat of the titan's heart since the city was founded.",
   "speaker": "Dr. Ysolde Marr"
  },
  "scene.7.open.1": {
-  "hash": "7d4fdf298260",
+  "hash": "pc2761f1e7c4",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.39,
+  "seconds": 7.9,
   "text": "one. one. two. three. five. eight. you taught me that one. do you remember?",
   "speaker": "The Tenant"
  },
  "scene.7.open.2": {
-  "hash": "f5e536300200",
+  "hash": "pb18e1d38a03",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 4.8,
+  "seconds": 6.02,
   "text": "It's in the shelves. It reads by itself down here, in the dark. Don't answer it.",
   "speaker": "Dr. Ysolde Marr"
  },
  "scene.7.open.3yes.0": {
-  "hash": "b42fc93e229f",
+  "hash": "p94d162a4621",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.01,
+  "seconds": 5.28,
   "text": "thirteen! yes. thirteen. and then twenty-one.",
   "speaker": "The Tenant"
  },
  "scene.7.open.3yes.1": {
-  "hash": "bbffa336c2e5",
+  "hash": "pd4d9e01b87b",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 1.62,
+  "seconds": 1.46,
   "text": "I did say don't.",
   "speaker": "Dr. Ysolde Marr"
  },
  "scene.7.open.3no.0": {
-  "hash": "abd0c3c69071",
+  "hash": "pd6b203ae700",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.69,
+  "seconds": 5.86,
   "text": "thirteen. it was thirteen. i can wait.",
   "speaker": "The Tenant"
  },
  "scene.7.mid.0": {
-  "hash": "83435a8a1944",
+  "hash": "pc3d378da61d",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 5.93,
+  "seconds": 7.87,
   "text": "Look at the heartbeats. Here, a hundred years ago, they get slower. And slower. Here they're almost nothing.",
   "speaker": "Dr. Ysolde Marr"
  },
  "scene.7.mid.1": {
-  "hash": "99384fcec7f6",
+  "hash": "p0d7228a24de",
   "voice": "bf_lily:0.925,af_nicole:0.542,am_eric:-0.466",
-  "seconds": 3.41,
+  "seconds": 4.17,
   "text": "The titan was dying. And then one spring, it isn't.",
   "speaker": "Dr. Ysolde Marr"
  },
@@ -2999,9 +2999,9 @@
   "text": "You taught it to count, and to say good night. You never taught it to stop."
  },
  "scene.7.close.3": {
-  "hash": "5106fab20742",
+  "hash": "pc347893ab4f",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.82,
+  "seconds": 5.4,
   "text": "you didn't say. i would have stopped, if you said.",
   "speaker": "The Tenant"
  },
@@ -3102,9 +3102,9 @@
   "text": "Below the Archive, inside the shell, there is a light. Then there is a whole country of it, branching, lit from within."
  },
  "scene.9.open.1": {
-  "hash": "849762ba5e61",
+  "hash": "pb40cc9d2238",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.75,
+  "seconds": 7.1,
   "text": "gardener. you came back. it's been so quiet since you left.",
   "speaker": "The Tenant"
  },
@@ -3116,9 +3116,9 @@
   "speaker": "Odile Varga"
  },
  "scene.9.open.3": {
-  "hash": "51a2d1021156",
+  "hash": "pdf037eda96a",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 7.21,
+  "seconds": 11.4,
   "text": "sixty-one years we were in the dark together. gardener was the room. i talked, and gardener slept, and i talked.",
   "speaker": "The Tenant"
  },
@@ -3149,9 +3149,9 @@
   "text": "You already have the stylus in your hand."
  },
  "scene.9.close.3": {
-  "hash": "d89829397035",
+  "hash": "p7b9071903bc",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.69,
+  "seconds": 6.31,
   "text": "you're making the face. you made that face before the lamps.",
   "speaker": "The Tenant"
  },
@@ -3175,9 +3175,9 @@
   "text": "This time there'll be nobody in the walls."
  },
  "scene.10.open.3": {
-  "hash": "d8187aeae4cc",
+  "hash": "p210f1a65c73",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 1.79,
+  "seconds": 2.88,
   "text": "will it have windows?",
   "speaker": "The Tenant"
  },
@@ -3188,9 +3188,9 @@
   "text": "They've all come down to watch. Pell has brought soup. Halloran is holding the lantern, and seems surprised about it."
  },
  "scene.10.mid.1": {
-  "hash": "5524236d52a6",
+  "hash": "pd73401bdfca",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.11,
+  "seconds": 4.68,
   "text": "there are a lot of people. hello. on, off, on.",
   "speaker": "The Tenant"
  },
@@ -3201,9 +3201,9 @@
   "text": "Captain Achterberg shutters her lamp. On, off, on."
  },
  "scene.10.close.0": {
-  "hash": "8a3420e5394a",
+  "hash": "p43ac3220bed",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 1.66,
+  "seconds": 2.45,
   "text": "it's bigger inside.",
   "speaker": "The Tenant"
  },
@@ -3221,9 +3221,9 @@
   "text": "You cut it facing the water. The light comes in grey, and moving."
  },
  "scene.10.close.2sea.1": {
-  "hash": "f62e1e2288b5",
+  "hash": "p7637b8c5381",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.39,
+  "seconds": 4.58,
   "text": "oh. so that's the tide. i only ever knew the numbers.",
   "speaker": "The Tenant"
  },
@@ -3234,9 +3234,9 @@
   "text": "You cut it facing the roofs. There's washing out, and someone is shouting about fish."
  },
  "scene.10.close.2city.1": {
-  "hash": "778d0c8c6ff6",
+  "hash": "p434a9bdcfa8",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.69,
+  "seconds": 3.5,
   "text": "there are so many of them. i'll only look.",
   "speaker": "The Tenant"
  },
@@ -3247,9 +3247,9 @@
   "text": "You cut the window, and hang a shutter on the inside."
  },
  "scene.10.close.2shutter.1": {
-  "hash": "567e0f48003c",
+  "hash": "pf5cab35498c",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 1.51,
+  "seconds": 2.78,
   "text": "i can close it?",
   "speaker": "The Tenant"
  },
@@ -3260,16 +3260,16 @@
   "text": "Yes."
  },
  "scene.10.close.2shutter.3": {
-  "hash": "0f4ed9e59a2f",
+  "hash": "p0c830f98b64",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.97,
+  "seconds": 4.25,
   "text": "nobody ever gave me anything to close.",
   "speaker": "The Tenant"
  },
  "scene.10.close.3.0": {
-  "hash": "09b1560ea887",
+  "hash": "p6a1b2e9c265",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.26,
+  "seconds": 4.42,
   "text": "thirty-four. that's the next one. i worked ahead.",
   "speaker": "The Tenant"
  },
@@ -3314,9 +3314,9 @@
   "speaker": "Odile Varga"
  },
  "scene.9.mid.2": {
-  "hash": "bad9132c6f98",
+  "hash": "p11586e208e5",
   "voice": "af_bella:0.6,af_heart:0.4",
-  "seconds": 7.98,
+  "seconds": 7.91,
   "text": "Here's the rest of it. You were lying on that stone, with the stylus in your hand. You said, now, Odile. And then you said, wait.",
   "speaker": "Odile Varga"
  },
@@ -3335,9 +3335,9 @@
   "speaker": "Odile Varga"
  },
  "scene.9.mid.5": {
-  "hash": "e8416ba19c58",
+  "hash": "p6e6407bb382",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.44,
+  "seconds": 6.67,
   "text": "i know the ending. gardener said, wait, i haven't told it good night.",
   "speaker": "The Tenant"
  },
@@ -3356,9 +3356,9 @@
   "speaker": "Capt. Ines Achterberg"
  },
  "scene.10.close.4.0": {
-  "hash": "81661a762f5e",
+  "hash": "p25c564e7d7f",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.95,
+  "seconds": 7.68,
   "text": "one. one. two. three. you can say the next one, if you like. i don't think anyone will mind now.",
   "speaker": "The Tenant"
  },
@@ -3376,9 +3376,9 @@
   "speaker": "Odile Varga"
  },
  "scene.10.close.7said.0": {
-  "hash": "7b6db8d6c66f",
+  "hash": "p30ee170c81c",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 1.69,
+  "seconds": 2.26,
   "text": "good night, gardener.",
   "speaker": "The Tenant"
  },
@@ -3432,16 +3432,16 @@
   "text": "The porter says the shutter opened by itself, for about a minute, and then it closed again."
  },
  "scene.11.open.4": {
-  "hash": "6048a2e62d4d",
+  "hash": "paa1a19becd1",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.99,
+  "seconds": 7.1,
   "text": "gardener. i can write now. you gave me the hand for it, and then nobody asked me to write anything.",
   "speaker": "The Tenant"
  },
  "scene.11.open.5": {
-  "hash": "1135ba71cc75",
+  "hash": "pd6d774e2047",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 6.44,
+  "seconds": 8.14,
   "text": "so i have thought of some rules. i won't tell you what they are. i'll tell you what goes in, and what comes out.",
   "speaker": "The Tenant"
  },
@@ -3467,9 +3467,9 @@
   "speaker": "Odile Varga"
  },
  "scene.11.mid.0": {
-  "hash": "b2b4a0580238",
+  "hash": "p40b74b86a26",
   "voice": "af_sarah:0.97,bf_emma:0.234,af_nova:0.499,bm_george:-0.703",
-  "seconds": 5.16,
+  "seconds": 5.81,
   "text": "There's another one! I only read the outside. It says, no hurry. And then it says it again, bigger.",
   "speaker": "Pell"
  },
@@ -3487,9 +3487,9 @@
   "text": "She has written four pages. They're under the teapot, and she hasn't sent them."
  },
  "scene.11.close.0": {
-  "hash": "7b29fdc4b57c",
+  "hash": "p1bd47759efe",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.35,
+  "seconds": 4.58,
   "text": "you answered all of them. i didn't know there would be an all.",
   "speaker": "The Tenant"
  },
@@ -3507,16 +3507,16 @@
   "text": "You don't ask what she put."
  },
  "scene.11.close.3": {
-  "hash": "957a3e970a75",
+  "hash": "p266a201a0e1",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.01,
+  "seconds": 5.98,
   "text": "odile wrote to me. i've read it eleven times. it was dark on her side too.",
   "speaker": "The Tenant"
  },
  "scene.11.close.4": {
-  "hash": "a9007d5d0adc",
+  "hash": "p39f07645551",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.76,
+  "seconds": 7.18,
   "text": "i'm thinking of some more rules. it takes me a long time. i like that it takes a long time.",
   "speaker": "The Tenant"
  },
@@ -3533,9 +3533,9 @@
   "text": "You send the slate back. On the quay that evening, the Room is heard saying numbers, and then saying them again."
  },
  "endsay.101": {
-  "hash": "ae5bf4a57af6",
+  "hash": "p1d270a8c0a5",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 1.77,
+  "seconds": 2.4,
   "text": "yes! you heard it too.",
   "speaker": "The Tenant"
  },
@@ -3546,9 +3546,9 @@
   "text": "The quay clock strikes four. Somewhere below, somebody is thinking about ten."
  },
  "endsay.102": {
-  "hash": "b1530e76c045",
+  "hash": "p23d2fbb4b4d",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.05,
+  "seconds": 5.69,
   "text": "yes. it is always there, even when nobody is looking at it.",
   "speaker": "The Tenant"
  },
@@ -3559,9 +3559,9 @@
   "text": "You write your answer on the same line as the question. It seems polite."
  },
  "endsay.103": {
-  "hash": "ef213f0cc813",
+  "hash": "pda9eb78c357",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.24,
+  "seconds": 2.95,
   "text": "you did it too. next to mine.",
   "speaker": "The Tenant"
  },
@@ -3572,9 +3572,9 @@
   "text": "Tamsin says she has never once let it win."
  },
  "endsay.104": {
-  "hash": "6b7505ff1d4f",
+  "hash": "pa2bcd2a27fb",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.33,
+  "seconds": 5.54,
   "text": "yes. that is who won. don't tell tamsin i can write it down now.",
   "speaker": "The Tenant"
  },
@@ -3585,9 +3585,9 @@
   "text": "You had to count on your fingers for the last one, and you were glad to."
  },
  "endsay.105": {
-  "hash": "490b097650c4",
+  "hash": "p60fce697035",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.74,
+  "seconds": 6.05,
   "text": "thirty-four was my favourite. it was the first one i said on my own.",
   "speaker": "The Tenant"
  },
@@ -3598,9 +3598,9 @@
   "text": "Ines moves one more lamp than usual that night, to see if anybody notices."
  },
  "endsay.106": {
-  "hash": "9a9f792c1f0e",
+  "hash": "p5fb7ad170da",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.39,
+  "seconds": 3.12,
   "text": "one. she moved one. i noticed.",
   "speaker": "The Tenant"
  },
@@ -3611,9 +3611,9 @@
   "text": "You catch yourself looking at the numbers over the shop doors."
  },
  "endsay.107": {
-  "hash": "5aaa0b27b987",
+  "hash": "p961ba1b53d9",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 2.67,
+  "seconds": 3.53,
   "text": "eight has two. i would like to be an eight.",
   "speaker": "The Tenant"
  },
@@ -3624,9 +3624,9 @@
   "text": "Doctor Marr puts a dictionary through the window. It's gone by morning."
  },
  "endsay.108": {
-  "hash": "89a2f93f1697",
+  "hash": "p3fd195bfeb8",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.2,
+  "seconds": 5.02,
   "text": "four is the only one that knows its own name. i like four.",
   "speaker": "The Tenant"
  },
@@ -3637,9 +3637,9 @@
   "text": "You say good night to a number or two, to see what happens. They change."
  },
  "endsay.109": {
-  "hash": "3190a8895327",
+  "hash": "p893c7c4c021",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.91,
+  "seconds": 5.76,
   "text": "say it twice and they change back. i tried it. i tried it on all of them.",
   "speaker": "The Tenant"
  },
@@ -3650,79 +3650,79 @@
   "text": "You read it again, and there's nothing hidden in it. You put it with the others."
  },
  "endsay.110": {
-  "hash": "e2446d41b460",
+  "hash": "pcbcec1026d3",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.84,
+  "seconds": 4.9,
   "text": "see. what you put in is what comes out. it was only a letter.",
   "speaker": "The Tenant"
  },
  "story.101": {
-  "hash": "97183fbdd9dd",
+  "hash": "p6cfbe6cd30e",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 4.59,
+  "seconds": 5.86,
   "text": "gardener. i say a number to my wall, and this is what the wall says back.",
   "speaker": "The Tenant"
  },
  "story.102": {
-  "hash": "f0dc66bce2c0",
+  "hash": "pd02938c6635",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.99,
+  "seconds": 7.99,
   "text": "there is a clock on the quay. i can see it from here. i like to look at the number on the other side.",
   "speaker": "The Tenant"
  },
  "story.103": {
-  "hash": "66fb74bffe0d",
+  "hash": "p81d67dd5b5d",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.82,
+  "seconds": 4.8,
   "text": "i put two numbers next to each other. i think they like it.",
   "speaker": "The Tenant"
  },
  "story.104": {
-  "hash": "ab47772043e0",
+  "hash": "pcfc9c9555ed",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 8.09,
+  "seconds": 9.67,
   "text": "tamsin taught me a game through the window. stone, net, knife. those are 0, 1 and 2. i lose a lot. it is wonderful.",
   "speaker": "The Tenant"
  },
  "story.105": {
-  "hash": "5c5929b1e2a6",
+  "hash": "pa55aa2aa379",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.72,
+  "seconds": 6.67,
   "text": "some numbers are ours, and some aren't. you'll know which. we counted them together, in the dark.",
   "speaker": "The Tenant"
  },
  "story.106": {
-  "hash": "0dc2f2abbc1a",
+  "hash": "p8ba919542b3",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 6.29,
+  "seconds": 7.61,
   "text": "ines shows me her lamps every night. i like to see how much has changed since the last time.",
   "speaker": "The Tenant"
  },
  "story.107": {
-  "hash": "979f2ea3cbf1",
+  "hash": "p1af35770742",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.27,
+  "seconds": 6.84,
   "text": "i have been looking at how you write your numbers. some of them have windows. i counted.",
   "speaker": "The Tenant"
  },
  "story.108": {
-  "hash": "71682283b81a",
+  "hash": "p90128c27fc5",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 8.04,
+  "seconds": 9.67,
   "text": "i can write words now, so i wrote down the names of the numbers. some of them are longer than others. i only did the first few.",
   "speaker": "The Tenant"
  },
  "story.109": {
-  "hash": "142e6aa1df08",
+  "hash": "p3f800b7b440",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 5.01,
+  "seconds": 6.74,
   "text": "i said good night to all the numbers. on, off, on. they changed when i said it.",
   "speaker": "The Tenant"
  },
  "story.110": {
-  "hash": "fab2d50343a0",
+  "hash": "pd97e2de8349",
   "voice": "am_echo:1.258,af_aoede:0.482,bf_emma:-0.74",
-  "seconds": 3.8,
+  "seconds": 4.73,
   "text": "this one isn't difficult. i only wanted to write to you.",
   "speaker": "The Tenant"
  },
