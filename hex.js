@@ -147,7 +147,7 @@
     const [n, ...r] = w.split(/\s+/), c = n === 'select' ? 27 : CODE[n]; if (c === undefined) return null; const b = bytesOf(c);
     if (c >= 65 && c <= 68) { if (!r.length) return b; const v = number(c, r[0]); return v ? b + ' ' + hex(v) : null; }
     if (MEM[c]) { const o = /offset=(\d+)/.exec(w), a = /align=(\d+)/.exec(w); return `${b} ${h2(a ? Math.log2(+a[1]) : ALIGN(n))} ${hex(uleb(o ? +o[1] : 0))}`; }
-    if (c === 63 || c === 64 || c === 0x10b) return b + ' 00'; if (c === 0x10a) return b + ' 00 00'; if (c === 17) return b + ' ' + (/^\d+$/.test(r[0]) ? hex(uleb(+r[0])) : '00') + ' 00'; if (c === 14 && !r.length) return b;
+    if (c === 63 || c === 64 || c === 0x10b || c === 0x110 && !r.length) return b + ' 00'; if (c === 0x10a || c === 0x10e && !r.length) return b + ' 00 00'; if (c === 0xd0 && r.length === 1 && /^(func|extern)(ref)?$/.test(r[0])) return b + (r[0][0] === 'f' ? ' 70' : ' 6F'); if (c === 17) return b + ' ' + (/^\d+$/.test(r[0]) ? hex(uleb(+r[0])) : '00') + ' 00'; if (c === 14 && !r.length) return b;
     const k = c >= 32 && c <= 34 ? 'local' : c === 35 || c === 36 ? 'global' : c === 16 ? 'func' : c === 12 || c === 13 ? 'label' : ''; if (k) { if (!r.length) return b; if (r.length > 1) return null; const a = idx(k, r[0]); return a === null ? null : b + ' ' + hex(uleb(a)); }
     return r.length ? null : b;
   }
